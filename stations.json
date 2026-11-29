@@ -600,7 +600,7 @@
     "streamUrl": "https://stream.promomedios.com:8002/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s2996/images/logod.jpg",
     "genre": "Regional",
-    "bitrate": 56
+    "bitrate": 52
   },
   {
     "name": "Disco by Mix",
@@ -1011,7 +1011,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 112
+    "bitrate": 128
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -1285,7 +1285,7 @@
     "streamUrl": "https://stream5.mexiserver.com:1124/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s135047/images/logod.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "La T Grande 990 (Mty)",
@@ -1451,8 +1451,7 @@
     "streamUrl": "https://stream.zeno.fm/b55avvu0x1zuv",
     "logoUrl": "https://i.postimg.cc/mDmmr0DS/radiouniversidad881.png",
     "genre": "Music",
-    "bitrate": 24,
-    "offline": true
+    "bitrate": 24
   },
   {
     "name": "Radio Disney 92.1 (CDMX)",
@@ -1783,7 +1782,7 @@
     "streamUrl": "https://a13.asurahosting.com/listen/stereo_beam/radio.mp3",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/stereobeam.png?version=463fa9471ea5d1264b2b6886195a5782cd097d19",
     "genre": "General",
-    "bitrate": 208
+    "bitrate": 192
   },
   {
     "name": "Radio SUPERACIÓN ECMC",
@@ -2123,7 +2122,7 @@
     "streamUrl": "https://stream.zeno.fm/78c7xn154v8uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/fusiongrupera889fm.jpeg?version=0ef6313ee0c52b81c3abc114ceddffc792b8186d",
     "genre": "Regional",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "Cumbias Sonideras",
@@ -2528,8 +2527,7 @@
     "streamUrl": "https://radio.e-ver.com.mx:8001/live",
     "logoUrl": "https://i.postimg.cc/qM3fT6P7/radiobemba.png",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "LOS40 98.9 (Veracruz)",
@@ -3164,8 +3162,7 @@
     "streamUrl": "http://208.115.202.71:8461/stream",
     "logoUrl": "https://cdn.instant.audio/images/logos/emisoras-com-mx/fan-world-anime.png",
     "genre": "General",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "Bella Música 106.7 (Tapachula)",
@@ -4401,7 +4398,8 @@
     "streamUrl": "https://mdstrm.com/audio/67379e3e9cbec50af5c979ac/icecast.audio",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 93
+    "bitrate": 93,
+    "offline": true
   },
   {
     "name": "Mundo (Cuernavaca)",
@@ -4864,7 +4862,8 @@
     "streamUrl": "https://stream.zeno.fm/z2hquf0sa6wvv",
     "logoUrl": "https://gpsmedia.com.mx/wp-content/uploads/2023/04/wow-1-768x656.png",
     "genre": "News",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "100.1 Mágica (Parral)",
@@ -5399,7 +5398,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -6200,7 +6199,8 @@
     "streamUrl": "http://mensajito.mx:8000/nopalA",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "105.1 La Raza (Hermosillo)",
@@ -6241,7 +6241,7 @@
     "streamUrl": "http://stream.zeno.fm/ppk72mcbqs8uv",
     "logoUrl": "https://i.ytimg.com/vi/s4rgiw1yd84/hqdefault.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 112
   },
   {
     "name": "Arroba FM (León)",
@@ -7078,8 +7078,7 @@
     "streamUrl": "http://streamingcwsradio10.com:9346/;",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/XHNAL_digital89_logo.png",
     "genre": "News",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 48
   },
   {
     "name": "Super (Chilpancingo)",
@@ -7535,7 +7534,8 @@
     "streamUrl": "https://s2.mexside.net/8080/vive",
     "logoUrl": "https://cdn-profiles.tunein.com/s329845/images/logod.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Kebuena 92.3 (Cadereyta)",
@@ -8734,7 +8734,8 @@
     "streamUrl": "https://radioweb.stream/durango.durango/xhccav.aac/icecast.audio",
     "logoUrl": "https://i.postimg.cc/DzBDJJPg/lakebuena949.jpg",
     "genre": "Regional",
-    "bitrate": 32
+    "bitrate": 32,
+    "offline": true
   },
   {
     "name": "Candela 94.1 (San Luis Potosí)",
@@ -9036,7 +9037,8 @@
     "streamUrl": "http://stream.zeno.fm/allh8ihxbcntv",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Ultra 90.1 FM reynosa/RGV",
@@ -10290,7 +10292,7 @@
     "streamUrl": "https://stream-170.zeno.fm/0kq3bh5sq68uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwa3EzYmg1c3E2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzAuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IllGWXo0WTYxUk5LakVFSFpQUGdIc3ciLCJpYXQiOjE3NDcyNTY0NzksImV4cCI6MTc0NzI1NjUzOX0.VGxV3mUPhxm0Fm603nqpUjHoh2zQZVy0zGEMeIBUdH0",
     "logoUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/mA-Za9TCguV2jSLb8kxm55DJBDh1c9NZ_oLiUQoS9cQ/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3czNUNXeEFnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3d6OXpnb1FvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MzE2NjIzMTAwMA.webp",
     "genre": "General",
-    "bitrate": 80
+    "bitrate": 64
   },
   {
     "name": "Radio Autómata",
