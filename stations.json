@@ -600,7 +600,7 @@
     "streamUrl": "https://stream.promomedios.com:8002/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s2996/images/logod.jpg",
     "genre": "Regional",
-    "bitrate": 52
+    "bitrate": 56
   },
   {
     "name": "Disco by Mix",
@@ -1782,7 +1782,7 @@
     "streamUrl": "https://a13.asurahosting.com/listen/stereo_beam/radio.mp3",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/stereobeam.png?version=463fa9471ea5d1264b2b6886195a5782cd097d19",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 208
   },
   {
     "name": "Radio SUPERACIÓN ECMC",
@@ -2122,7 +2122,7 @@
     "streamUrl": "https://stream.zeno.fm/78c7xn154v8uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/fusiongrupera889fm.jpeg?version=0ef6313ee0c52b81c3abc114ceddffc792b8186d",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "Cumbias Sonideras",
@@ -3615,7 +3615,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 160
+    "bitrate": 320
   },
   {
     "name": "La Bonachona Radio",
@@ -3854,7 +3854,7 @@
     "streamUrl": "https://stream.zeno.fm/5ze4urxay98uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lamasprendida.jpeg?version=e1675afc7002512e3ede264658b5ab64f94cfeca",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 112
   },
   {
     "name": "Radiante FM 91.1",
@@ -4522,7 +4522,7 @@
     "streamUrl": "https://stream-51.zeno.fm/tn3ch5scy38uv?zs=0CgQIimsTR-hHP_HMaSszA",
     "logoUrl": "https://i.postimg.cc/tT5L6c1s/pixeldigitalradio.png",
     "genre": "Music",
-    "bitrate": 48
+    "bitrate": 96
   },
   {
     "name": "Sol FM 101.3 (Atlixco)",
@@ -4564,7 +4564,7 @@
     "streamUrl": "https://stream.zeno.fm/0snf1r835k0uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/freeaktivo.png?version=c15c4227378060ead10d6999928f75cc7dd952a6",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Classic Rock Fire",
@@ -4716,7 +4716,8 @@
     "streamUrl": "http://streamingcwsradio10.com:9350/;",
     "logoUrl": "https://i.postimg.cc/Cxy1B0J8/xhctn.jpg",
     "genre": "News",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "Exa FM 98.1 (Zamora)",
@@ -5398,7 +5399,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -6199,8 +6200,7 @@
     "streamUrl": "http://mensajito.mx:8000/nopalA",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "105.1 La Raza (Hermosillo)",
@@ -6241,7 +6241,7 @@
     "streamUrl": "http://stream.zeno.fm/ppk72mcbqs8uv",
     "logoUrl": "https://i.ytimg.com/vi/s4rgiw1yd84/hqdefault.jpg",
     "genre": "Music",
-    "bitrate": 112
+    "bitrate": 128
   },
   {
     "name": "Arroba FM (León)",
@@ -7520,7 +7520,7 @@
     "streamUrl": "http://stream.zeno.fm/tou6mhyhcueuv",
     "logoUrl": "https://en-vivo.radiozitacuaro.com/images/esencia.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 256
   },
   {
     "name": "La Coyotera 102.3 (Gdl)",
@@ -7534,8 +7534,7 @@
     "streamUrl": "https://s2.mexside.net/8080/vive",
     "logoUrl": "https://cdn-profiles.tunein.com/s329845/images/logod.png",
     "genre": "Music",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Kebuena 92.3 (Cadereyta)",
@@ -7927,7 +7926,8 @@
     "streamUrl": "http://stream.zeno.fm/47zpzaa0fkhvv",
     "logoUrl": "https://i.postimg.cc/cLHBSx7n/vidaazul.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio UdeG Autlán",
@@ -8713,7 +8713,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhgda",
     "logoUrl": "https://backend-audiorama-media.s3.amazonaws.com/2024/10/GUADALAJARA-891.png",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "Radio Vital (Guadalajara)",
@@ -8734,8 +8734,7 @@
     "streamUrl": "https://radioweb.stream/durango.durango/xhccav.aac/icecast.audio",
     "logoUrl": "https://i.postimg.cc/DzBDJJPg/lakebuena949.jpg",
     "genre": "Regional",
-    "bitrate": 32,
-    "offline": true
+    "bitrate": 32
   },
   {
     "name": "Candela 94.1 (San Luis Potosí)",
