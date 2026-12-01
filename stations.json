@@ -212,7 +212,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7008/;",
     "logoUrl": "https://i.ibb.co/dLccPSf/tuestacion.png",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "¡Que Viva México!",
@@ -1175,7 +1175,7 @@
     "streamUrl": "http://stream-142.zeno.fm/9y6n2h9v2ehvv?zs=haS8YwG0TXWB3MU9AdJVjA",
     "logoUrl": "https://www.radio-en-vivo.mx/favicon.ico",
     "genre": "Regional",
-    "bitrate": 192
+    "bitrate": 224
   },
   {
     "name": "Radio 620",
@@ -1237,7 +1237,7 @@
     "streamUrl": "https://stream.zeno.fm/9y6f68ssq0hvv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/playmusicguadalajara.png?version=270f66845f1802b89a7b008475de64f657855ff7",
     "genre": "Music",
-    "bitrate": 320
+    "bitrate": 112
   },
   {
     "name": "La Ke Buena 102.7 FM (Torreón)",
@@ -3341,7 +3341,8 @@
     "streamUrl": "https://radios.medialive.stream:7013/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/solo-temazos.jpeg?version=96273d2cdbdc50ce40d8a772a939624a1175991b",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "La Jarocha FM",
@@ -3650,7 +3651,7 @@
     "streamUrl": "https://yafm.centrocibernetico.com/yafmveracruz",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/yafm.jpeg?version=6925db34baedc88891cc0fd8f59522a2822b5dfc",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 48
   },
   {
     "name": "La SanFe Radio",
@@ -3699,8 +3700,7 @@
     "streamUrl": "https://us2.maindigitalstream.com/ssl/8226",
     "logoUrl": "https://i.postimg.cc/vmTmtCL8/radiovision.png",
     "genre": "Religious",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Amor 93.1 (Guadalajara)",
@@ -4522,7 +4522,7 @@
     "streamUrl": "https://stream-51.zeno.fm/tn3ch5scy38uv?zs=0CgQIimsTR-hHP_HMaSszA",
     "logoUrl": "https://i.postimg.cc/tT5L6c1s/pixeldigitalradio.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 48
   },
   {
     "name": "Sol FM 101.3 (Atlixco)",
@@ -4564,7 +4564,7 @@
     "streamUrl": "https://stream.zeno.fm/0snf1r835k0uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/freeaktivo.png?version=c15c4227378060ead10d6999928f75cc7dd952a6",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Classic Rock Fire",
@@ -4941,7 +4941,7 @@
     "streamUrl": "https://sgaudio.centrocibernetico.com/yafmveracruz",
     "logoUrl": "https://cdn-profiles.tunein.com/s87556/images/logog.jpg",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 48
   },
   {
     "name": "La Lupe 95.3 (Chetumal)",
@@ -7506,7 +7506,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7008/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s47102/images/logod.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "98.5 Exa FM (Tuxtla)",
@@ -7575,7 +7575,7 @@
     "streamUrl": "https://servidor16-2.brlogic.com:7062/live",
     "logoUrl": "https://platform-upload.cdn-brlogic.com/253324/editor/d865aadedcacf11cba4ec34bcf31867f.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "LOS40 Oaxaca",
@@ -7977,8 +7977,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7067/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Radio Chan Santa Cruz",
@@ -8006,7 +8005,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 23
   },
   {
     "name": "Buenisiima CDMX",
@@ -8417,7 +8416,7 @@
     "streamUrl": "http://sigmaradio.stream:9000/index",
     "logoUrl": "https://sigmaradiodelicias.com/wp-content/uploads/2018/08/cropped-favicon-sigmaradio-180x180.png",
     "genre": "Music",
-    "bitrate": 75
+    "bitrate": 80
   },
   {
     "name": "102.9 Buenavista Radio (Ciudad Valles)",
@@ -8523,7 +8522,7 @@
     "streamUrl": "https://panel.turadiodigital.com/8010/;stream.mp3",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 24
   },
   {
     "name": "KY (Magdalena de Kino)",
@@ -8706,14 +8705,14 @@
     "streamUrl": "https://ssl.sigmaradio.stream:9004/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s148725/images/logod.png",
     "genre": "Music",
-    "bitrate": 80
+    "bitrate": 75
   },
   {
     "name": "GDL 89.1 La Bestia Grupera XHGDA",
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhgda",
     "logoUrl": "https://backend-audiorama-media.s3.amazonaws.com/2024/10/GUADALAJARA-891.png",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 25
   },
   {
     "name": "Radio Vital (Guadalajara)",
@@ -9610,7 +9609,8 @@
     "streamUrl": "https://radios.blumhost.es/8104/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "99.7 Globo (Ciudad Acuña)",
@@ -10339,8 +10339,7 @@
     "streamUrl": "https://streaming.shoutcast.com/laperrona",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/964/la-perrona.fa0fb94c.png",
     "genre": "Regional",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La GS 104.7 FM Guasave",
@@ -10598,8 +10597,7 @@
     "streamUrl": "https://streaming.shoutcast.com/xhld-radio-costa",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-costa-103-9-fm-autlan-de-navarro-mexico.webp",
     "genre": "News",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "Radio Patos",
