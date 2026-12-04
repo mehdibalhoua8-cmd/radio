@@ -494,7 +494,7 @@
     "streamUrl": "https://live.convoynetwork.com/stream",
     "logoUrl": "https://convoynetwork.com/assets/favicon.7a65c983.ico",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 72
   },
   {
     "name": "Cumbias Inmortales Radio (Monterrey)",
@@ -1675,8 +1675,7 @@
     "streamUrl": "https://s4.voscast.com:8759/morelia.mp3",
     "logoUrl": "https://radiomejor.mx/favicon.ico",
     "genre": "Music",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "La Tapatia 103.5 (Gdl)",
@@ -2442,14 +2441,16 @@
     "streamUrl": "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6737870cf12274fb020c287a",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/la-lupe-907.png?version=9c9cacd9d326d701ebda158471aec1acc11cfd92",
     "genre": "Regional",
-    "bitrate": 93
+    "bitrate": 93,
+    "offline": true
   },
   {
     "name": "89.5 La Lupe (Fortín)",
     "streamUrl": "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/672cec266ac145ede1027a7b",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/la-lupe-895.png?version=129371b9b0504440984416eac6ac28dcd6f050d3",
     "genre": "Regional",
-    "bitrate": 125
+    "bitrate": 125,
+    "offline": true
   },
   {
     "name": "La Lupe 100.9 (Xalapa)",
@@ -2470,7 +2471,8 @@
     "streamUrl": "http://sp2.servidorrprivado.com:9366/;",
     "logoUrl": "https://cdn-profiles.tunein.com/s262767/images/logod.jpg",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Esencial Radio",
@@ -3086,7 +3088,7 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6674/stream",
     "logoUrl": "https://i.postimg.cc/x1pzfJxn/exa1070.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "LA HR 1090 (Puebla)",
@@ -3449,7 +3451,8 @@
     "streamUrl": "https://radios.liberaturadio.org/fmcholollan",
     "logoUrl": "https://fmcholollan.org.mx/wp-content/uploads/2018/08/logoCho.png",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "La Jefa (Camargo)",
@@ -3645,7 +3648,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Bonachona Radio",
@@ -3694,7 +3697,8 @@
     "streamUrl": "https://stream.zeno.fm/pfyc6yp9d78uv",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-arroba-fm-96-1-fm-puebla-mexico.webp",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "La Grande del Sureste 90.3",
@@ -3946,7 +3950,8 @@
     "streamUrl": "https://st3.inkaniserver.net:8052/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radioactivatx.png?version=848919a2dbf3d69d4d9a80512dca65640f3fdb1e",
     "genre": "General",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "Con Madre 92.1 (Ciudad Obregón)",
@@ -4219,7 +4224,7 @@
     "streamUrl": "https://stream20.usastreams.com/8054/stream",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/287/la-99-fm.13dfbf8e.jpg",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Apostolicus 1370 (Gdl)",
@@ -4421,7 +4426,8 @@
     "streamUrl": "https://my.radiolize.com/radio/8180/192kbps.mp3",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/felaradio.png?version=5f17ec4db88077597d3eb072899a3a374a59d513",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "La Lupe Ciudad Victoria 95.3 FM",
@@ -4608,7 +4614,8 @@
     "streamUrl": "https://sonic.sistemahost.es/8032/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radioemisor.png?version=659dd4ba6184e2388fd1173f3ba586b428827bb5",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Stereo Love 2012",
@@ -5432,7 +5439,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -6646,7 +6653,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 25
+    "bitrate": 24
   },
   {
     "name": "La Chabela",
@@ -6801,7 +6808,8 @@
     "streamUrl": "https://stream.zeno.fm/zw4d9uekzxquv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Universo 94.9",
@@ -7614,7 +7622,7 @@
     "streamUrl": "https://servidor16-2.brlogic.com:7062/live",
     "logoUrl": "https://platform-upload.cdn-brlogic.com/253324/editor/d865aadedcacf11cba4ec34bcf31867f.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "LOS40 Oaxaca",
@@ -7995,7 +8003,8 @@
     "streamUrl": "https://radios.medialive.stream:7002/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Caribe 101.9 FM Cancún",
@@ -8393,7 +8402,8 @@
     "streamUrl": "https://streams.radiomast.io/4672e61f-eea5-424e-a686-da0e7d1088f2",
     "logoUrl": "https://cdn-profiles.tunein.com/s350929/images/logod.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Laredos Classic Hits (Nuevo Laredo) 107.3",
@@ -8455,7 +8465,7 @@
     "streamUrl": "http://sigmaradio.stream:9000/index",
     "logoUrl": "https://sigmaradiodelicias.com/wp-content/uploads/2018/08/cropped-favicon-sigmaradio-180x180.png",
     "genre": "Music",
-    "bitrate": 80
+    "bitrate": 75
   },
   {
     "name": "102.9 Buenavista Radio (Ciudad Valles)",
@@ -8525,8 +8535,7 @@
     "streamUrl": "https://server.streamingradios.net:7021/stream/1/",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "Mamut Radio",
@@ -8745,7 +8754,7 @@
     "streamUrl": "https://ssl.sigmaradio.stream:9004/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s148725/images/logod.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 80
   },
   {
     "name": "GDL 89.1 La Bestia Grupera XHGDA",
@@ -9041,7 +9050,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8250/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Reverenda FM",
@@ -9652,8 +9662,7 @@
     "streamUrl": "https://radios.blumhost.es/8104/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "99.7 Globo (Ciudad Acuña)",
@@ -9703,7 +9712,7 @@
     "streamUrl": "https://stream20.usastreams.com:8070/stream",
     "logoUrl": "https://www.lacomadre1017.com/wp-content/uploads/2025/11/logo_comadre-1.png",
     "genre": "Regional",
-    "bitrate": 112
+    "bitrate": 128
   },
   {
     "name": "Exosfera Radio",
@@ -9920,7 +9929,7 @@
     "streamUrl": "https://stream.zeno.fm/pxsn7t7zfkhvv",
     "logoUrl": "https://static.wixstatic.com/media/c7da22_673fbcf9ced64c7fbf528ed12839c9e6%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/c7da22_673fbcf9ced64c7fbf528ed12839c9e6%7emv2.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Bestia Grupera Puerto Peñasco 93.5 FM",
