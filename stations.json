@@ -494,7 +494,7 @@
     "streamUrl": "https://live.convoynetwork.com/stream",
     "logoUrl": "https://convoynetwork.com/assets/favicon.7a65c983.ico",
     "genre": "Music",
-    "bitrate": 72
+    "bitrate": 56
   },
   {
     "name": "Cumbias Inmortales Radio (Monterrey)",
@@ -1015,7 +1015,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 112
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -2146,7 +2146,7 @@
     "streamUrl": "https://stream.zeno.fm/78c7xn154v8uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/fusiongrupera889fm.jpeg?version=0ef6313ee0c52b81c3abc114ceddffc792b8186d",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "Cumbias Sonideras",
@@ -2279,7 +2279,7 @@
     "streamUrl": "https://sonic.sistemahost.es/8038/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Amor 91.7 (Xalapa)",
@@ -2426,7 +2426,8 @@
     "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/672a64d1334617594f464d9d",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/milenionoticias1090.png?version=9e6de66d4701ac6658c5f6911313ce667f2a5167",
     "genre": "News",
-    "bitrate": 93
+    "bitrate": 93,
+    "offline": true
   },
   {
     "name": "La Lupe 95.3 (Tijuana)",
@@ -2471,8 +2472,7 @@
     "streamUrl": "http://sp2.servidorrprivado.com:9366/;",
     "logoUrl": "https://cdn-profiles.tunein.com/s262767/images/logod.jpg",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Esencial Radio",
@@ -2633,7 +2633,8 @@
     "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6737c1d31f0ca80ddd994f5e",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lacomadre1071.jpeg?version=8e1bb794d5f6da0afe23f44327b745e225cbbfe1",
     "genre": "Regional",
-    "bitrate": 93
+    "bitrate": 93,
+    "offline": true
   },
   {
     "name": "KCDMX Radio",
@@ -2690,7 +2691,7 @@
     "streamUrl": "https://stream.zeno.fm/cltpbd1wwacvv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/houseradiomx.png?version=dfb5526cfbff90c0ec1bdbf315822ca204b54073",
     "genre": "General",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "Eternamente Enamora2",
@@ -3372,8 +3373,7 @@
     "streamUrl": "https://radios.medialive.stream:7013/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/solo-temazos.jpeg?version=96273d2cdbdc50ce40d8a772a939624a1175991b",
     "genre": "General",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 192
   },
   {
     "name": "La Jarocha FM",
@@ -3451,8 +3451,7 @@
     "streamUrl": "https://radios.liberaturadio.org/fmcholollan",
     "logoUrl": "https://fmcholollan.org.mx/wp-content/uploads/2018/08/logoCho.png",
     "genre": "General",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 192
   },
   {
     "name": "La Jefa (Camargo)",
@@ -3648,7 +3647,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 320
   },
   {
     "name": "La Bonachona Radio",
@@ -3824,7 +3823,8 @@
     "streamUrl": "https://cast.zuperdns.net/8010/stream/",
     "logoUrl": "https://cdn-web.tunein.com/assets/img/apple-touch-icon-180.png",
     "genre": "Religious",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "+Azul Radio (Veracruz)",
@@ -3950,8 +3950,7 @@
     "streamUrl": "https://st3.inkaniserver.net:8052/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radioactivatx.png?version=848919a2dbf3d69d4d9a80512dca65640f3fdb1e",
     "genre": "General",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 48
   },
   {
     "name": "Con Madre 92.1 (Ciudad Obregón)",
@@ -4224,7 +4223,7 @@
     "streamUrl": "https://stream20.usastreams.com/8054/stream",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/287/la-99-fm.13dfbf8e.jpg",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Apostolicus 1370 (Gdl)",
@@ -4252,7 +4251,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhto",
     "logoUrl": "https://cdn-profiles.tunein.com/s342438/images/logod.png",
     "genre": "Music",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "La Gigante 95.3 (Piedras Negras)",
@@ -4614,8 +4613,7 @@
     "streamUrl": "https://sonic.sistemahost.es/8032/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radioemisor.png?version=659dd4ba6184e2388fd1173f3ba586b428827bb5",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Stereo Love 2012",
@@ -5439,7 +5437,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -5647,7 +5645,7 @@
     "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEDKR_AM_SC",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 48
+    "bitrate": 128
   },
   {
     "name": "Código Libre Radio",
@@ -7124,7 +7122,8 @@
     "streamUrl": "http://streamingcwsradio10.com:9346/;",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/XHNAL_digital89_logo.png",
     "genre": "News",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "Super (Chilpancingo)",
@@ -7567,7 +7566,7 @@
     "streamUrl": "http://stream.zeno.fm/tou6mhyhcueuv",
     "logoUrl": "https://en-vivo.radiozitacuaro.com/images/esencia.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 256
   },
   {
     "name": "La Coyotera 102.3 (Gdl)",
@@ -8402,8 +8401,7 @@
     "streamUrl": "https://streams.radiomast.io/4672e61f-eea5-424e-a686-da0e7d1088f2",
     "logoUrl": "https://cdn-profiles.tunein.com/s350929/images/logod.png",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Laredos Classic Hits (Nuevo Laredo) 107.3",
@@ -8570,7 +8568,7 @@
     "streamUrl": "https://panel.turadiodigital.com/8010/;stream.mp3",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 24
+    "bitrate": 128
   },
   {
     "name": "KY (Magdalena de Kino)",
@@ -8875,7 +8873,7 @@
     "streamUrl": "https://sp3.servidorrprivado.com/8160/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 48
+    "bitrate": 56
   },
   {
     "name": "Monte Maria",
@@ -9050,8 +9048,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8250/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Reverenda FM",
@@ -9712,7 +9709,7 @@
     "streamUrl": "https://stream20.usastreams.com:8070/stream",
     "logoUrl": "https://www.lacomadre1017.com/wp-content/uploads/2025/11/logo_comadre-1.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 112
   },
   {
     "name": "Exosfera Radio",
@@ -9768,7 +9765,8 @@
     "streamUrl": "https://playradio.mx/proxy/qcaderyta?mp=/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Coahuila Hoy Radio 102.5 (Saltillo)",
@@ -9873,7 +9871,8 @@
     "streamUrl": "https://la-q.b-cdn.net/stream",
     "logoUrl": "https://globalmediarocks.s3-us-west-1.amazonaws.com/uploads/692f4bc4-953f-4afa-9b96-8fe8948e949f/laq.jpg",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Chetumal FM",
@@ -10177,7 +10176,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 96
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
