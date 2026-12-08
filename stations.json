@@ -494,7 +494,7 @@
     "streamUrl": "https://live.convoynetwork.com/stream",
     "logoUrl": "https://convoynetwork.com/assets/favicon.7a65c983.ico",
     "genre": "Music",
-    "bitrate": 56
+    "bitrate": 64
   },
   {
     "name": "Cumbias Inmortales Radio (Monterrey)",
@@ -1015,7 +1015,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 112
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -2119,7 +2119,7 @@
     "streamUrl": "https://mixgrupero.online:8000/radio.mp3",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/mixgrupero.png?version=e23a9cb40adbc2244f2ff8c3486acf58cb6648f9",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 48
   },
   {
     "name": "Cosco FM",
@@ -2557,8 +2557,7 @@
     "streamUrl": "https://radio.e-ver.com.mx:8001/live",
     "logoUrl": "https://i.postimg.cc/qM3fT6P7/radiobemba.png",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "LOS40 98.9 (Veracruz)",
@@ -3649,7 +3648,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "La Bonachona Radio",
@@ -7124,7 +7123,8 @@
     "streamUrl": "http://streamingcwsradio10.com:9346/;",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/XHNAL_digital89_logo.png",
     "genre": "News",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "Super (Chilpancingo)",
@@ -7588,7 +7588,8 @@
     "streamUrl": "https://laradiossl.online:10567/;",
     "logoUrl": "https://i.postimg.cc/J4ytxwrG/la-kebuena-cadereyta.jpg",
     "genre": "Regional",
-    "bitrate": 32
+    "bitrate": 32,
+    "offline": true
   },
   {
     "name": "La Invasora 98.9 (Aguascalientes)",
@@ -7622,7 +7623,7 @@
     "streamUrl": "https://servidor16-2.brlogic.com:7062/live",
     "logoUrl": "https://platform-upload.cdn-brlogic.com/253324/editor/d865aadedcacf11cba4ec34bcf31867f.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "LOS40 Oaxaca",
@@ -8740,8 +8741,7 @@
     "streamUrl": "http://stream.zeno.fm/bcbs57s5dkhvv",
     "logoUrl": "https://i.postimg.cc/jjgCfJD6/rocola.png",
     "genre": "Music",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Ke Buena 100.7 Ruiz",
@@ -9324,7 +9324,8 @@
     "streamUrl": "https://app.sonicpanelradio.com/8288/stream",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s91092d.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Sensitiva 88.3 (Maravatio)",
@@ -9860,7 +9861,8 @@
     "streamUrl": "https://play10.tikast.com/proxy/estereo?mp=/stream",
     "logoUrl": "https://www.facebook.com/estereocolor.live",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "1120 Red Ciudadana (Puebla)",
@@ -9903,8 +9905,7 @@
     "streamUrl": "https://cdn1.onstream.audio/proxy/xhita/stream",
     "logoUrl": "https://www.audiorama.mx/contenidos/banners/super--20231003165439.png",
     "genre": "Music",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "Romatica",
@@ -10180,7 +10181,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 192
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
