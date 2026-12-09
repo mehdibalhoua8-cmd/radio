@@ -600,7 +600,7 @@
     "streamUrl": "https://stream.promomedios.com:8002/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s2996/images/logod.jpg",
     "genre": "Regional",
-    "bitrate": 52
+    "bitrate": 56
   },
   {
     "name": "Disco by Mix",
@@ -1015,7 +1015,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 112
+    "bitrate": 32
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -1293,7 +1293,7 @@
     "streamUrl": "https://stream5.mexiserver.com:1124/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s135047/images/logod.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La T Grande 990 (Mty)",
@@ -1814,7 +1814,8 @@
     "streamUrl": "https://sp5.servidorrprivado.com/8692/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radiosuperacionecmc.png?version=e2fb388e767a806966ac5283cd7997a824156041",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Sugoi Stereo FM",
@@ -1877,7 +1878,7 @@
     "streamUrl": "https://radio11.servidorderadio.net/8084/radio",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 128
   },
   {
     "name": "91.5 Exa FM (Ciudad Acuña)",
@@ -3019,8 +3020,7 @@
     "name": "Radio Fórmula 100.1 (Poza Rica)",
     "streamUrl": "https://stream.radiojar.com/yqkm4a9n3p8uv",
     "logoUrl": "https://i.iheart.com/v3/re/new_assets/5ec846d816ae36fb1eabb149",
-    "genre": "News",
-    "offline": true
+    "genre": "News"
   },
   {
     "name": "2022 FM (Morelia)",
@@ -3627,7 +3627,7 @@
     "streamUrl": "https://stream.laut.fm/laondaradio?ref=radiode",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/laonda.png?version=3f73258cb071f256595a2e45276ca9b0507f444f",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "Jazz FM CDMX",
@@ -3648,7 +3648,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "La Bonachona Radio",
@@ -4252,7 +4252,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhto",
     "logoUrl": "https://cdn-profiles.tunein.com/s342438/images/logod.png",
     "genre": "Music",
-    "bitrate": 24
+    "bitrate": 25
   },
   {
     "name": "La Gigante 95.3 (Piedras Negras)",
@@ -6555,8 +6555,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8068/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Radio Evolución",
@@ -6652,7 +6651,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 23
   },
   {
     "name": "La Chabela",
@@ -6758,7 +6757,7 @@
     "streamUrl": "https://stereoatlaco-cybertec.radioca.st/stream.mp3",
     "logoUrl": "https://i.postimg.cc/nhyjdX7P/superstereomiled1047.png",
     "genre": "News",
-    "bitrate": 320
+    "bitrate": 192
   },
   {
     "name": "Rock Connection 77",
@@ -7123,8 +7122,7 @@
     "streamUrl": "http://streamingcwsradio10.com:9346/;",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/XHNAL_digital89_logo.png",
     "genre": "News",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 48
   },
   {
     "name": "Super (Chilpancingo)",
@@ -7447,8 +7445,7 @@
     "streamUrl": "https://sp3.servidorrprivado.com:10938/;",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 80,
-    "offline": true
+    "bitrate": 80
   },
   {
     "name": "Manzana Radio 100.7 FM",
@@ -7588,8 +7585,7 @@
     "streamUrl": "https://laradiossl.online:10567/;",
     "logoUrl": "https://i.postimg.cc/J4ytxwrG/la-kebuena-cadereyta.jpg",
     "genre": "Regional",
-    "bitrate": 32,
-    "offline": true
+    "bitrate": 32
   },
   {
     "name": "La Invasora 98.9 (Aguascalientes)",
@@ -7651,7 +7647,7 @@
     "streamUrl": "https://stream.zeno.fm/bds3sefnuuquv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 56
   },
   {
     "name": "JM Radio Mas Tropical",
@@ -7835,7 +7831,7 @@
     "streamUrl": "https://stream.zeno.fm/475h26fvz2quv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 88
   },
   {
     "name": "Éxtasis Digital 102.7 FM",
@@ -7863,7 +7859,7 @@
     "streamUrl": "https://stream.zeno.fm/0ssyb808fxquv.aac",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "Romance 99.5 FM",
@@ -8055,7 +8051,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "Buenisiima CDMX",
@@ -8467,7 +8463,7 @@
     "streamUrl": "http://sigmaradio.stream:9000/index",
     "logoUrl": "https://sigmaradiodelicias.com/wp-content/uploads/2018/08/cropped-favicon-sigmaradio-180x180.png",
     "genre": "Music",
-    "bitrate": 75
+    "bitrate": 96
   },
   {
     "name": "102.9 Buenavista Radio (Ciudad Valles)",
@@ -8755,7 +8751,7 @@
     "streamUrl": "https://ssl.sigmaradio.stream:9004/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s148725/images/logod.png",
     "genre": "Music",
-    "bitrate": 80
+    "bitrate": 75
   },
   {
     "name": "GDL 89.1 La Bestia Grupera XHGDA",
@@ -9198,7 +9194,7 @@
     "streamUrl": "https://stereotoluca-cybertec.radioca.st/stream",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 320
+    "bitrate": 192
   },
   {
     "name": "La Super Grupera 102.1 (Guaymas)",
@@ -9317,7 +9313,7 @@
     "streamUrl": "https://miledgdl-cybertec.radioca.st/;",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 320
+    "bitrate": 192
   },
   {
     "name": "LA Z 96.3 (Morelia)",
@@ -9926,7 +9922,8 @@
     "streamUrl": "https://stream.zeno.fm/1wrfycr3ekhvv",
     "logoUrl": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FvQKgaKn0gCMzGSZUr642spOA6KJBqprU_KnlA1j5gFA%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNBb0t5T21na01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJa2J6N19nb01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE2ODg1NTU3OTYwMDA_dT01NzQ5NTI0.webp&w=1920&q=70",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Fiesta Mexicana Tampico 91.7 FM",
@@ -10132,7 +10129,7 @@
     "streamUrl": "https://stream.zeno.fm/c6ivk9nkbabtv",
     "logoUrl": "https://caferadio98.web.app/img/iconos/256.png",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Https",
@@ -10181,7 +10178,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 96
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
