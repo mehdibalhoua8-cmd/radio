@@ -411,7 +411,8 @@
     "streamUrl": "https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/673782709422ca09f9b7bd3c",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lacalientetorreon.png?version=688c9ddf4e8be7d91223b36ac1ae0d76d05b2d28",
     "genre": "General",
-    "bitrate": 93
+    "bitrate": 93,
+    "offline": true
   },
   {
     "name": "La mejor (Estéreo gallito)",
@@ -1001,7 +1002,8 @@
     "streamUrl": "https://mmradio-lb.mmlabs.mx/xergfm",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/rgladeportiva.png?version=db705941b17a7ffa1fc6061117433efca77f439a",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Traviesa 106.7 FM",
@@ -1015,7 +1017,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 32
+    "bitrate": 128
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -2148,7 +2150,7 @@
     "streamUrl": "https://stream.zeno.fm/78c7xn154v8uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/fusiongrupera889fm.jpeg?version=0ef6313ee0c52b81c3abc114ceddffc792b8186d",
     "genre": "Regional",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "Cumbias Sonideras",
@@ -2460,7 +2462,8 @@
     "streamUrl": "https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/672cf91376b5a6eeae594b58",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/la-lupe-1009.png?version=555beb28f8b828a9084a0058aba5597d2e0e3061",
     "genre": "Regional",
-    "bitrate": 93
+    "bitrate": 93,
+    "offline": true
   },
   {
     "name": "BOLLOCKS Rock & Metal Radio",
@@ -2889,7 +2892,7 @@
     "streamUrl": "http://stream-289.surfernetwork.com/w2j6dhtr3jmvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Mmo2ZGh0cjNqbXZ2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikt5aDhYUHJOU3VTTW05R3lpWDg5NnciLCJpYXQiOjE3OTM1Nzc3MTUsImV4cCI6MTc5MzU3Nzc3NX0.-5rYbaK5RGGKaV8hotXLPnty8PhiBcRtzx-Qe5VA5bU",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "103.1 Imagen Radio (San Luis Potosí)",
@@ -2924,7 +2927,7 @@
     "streamUrl": "https://servidor39.brlogic.com:7414/live",
     "logoUrl": "https://station-images-prod.radio-assets.com/175/laqueromantica.png?version=6935de7e15a35d629eb661415d91d403367e5df7",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Neon Radio",
@@ -3055,7 +3058,8 @@
     "streamUrl": "https://mmradio-lb.mmlabs.mx/xhlupefm",
     "logoUrl": "https://i.iheart.com/v3/re/new_assets/62a8b41f9b797b57e725f35e",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Los Compadres",
@@ -3090,7 +3094,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6674/stream",
     "logoUrl": "https://i.postimg.cc/x1pzfJxn/exa1070.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "LA HR 1090 (Puebla)",
@@ -3627,7 +3632,7 @@
     "streamUrl": "https://stream.laut.fm/laondaradio?ref=radiode",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/laonda.png?version=3f73258cb071f256595a2e45276ca9b0507f444f",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 80
   },
   {
     "name": "Jazz FM CDMX",
@@ -4600,7 +4605,7 @@
     "streamUrl": "https://stream.zeno.fm/0snf1r835k0uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/freeaktivo.png?version=c15c4227378060ead10d6999928f75cc7dd952a6",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Classic Rock Fire",
@@ -5570,7 +5575,8 @@
     "streamUrl": "https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/672cf08df19248c08339a8f4",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/hitsfmchihuahua.png?version=702f8432b614a6dc149ee60641e1f59f127ec3d9",
     "genre": "Music",
-    "bitrate": 93
+    "bitrate": 93,
+    "offline": true
   },
   {
     "name": "Magnética FM 101.3 (San Luis Potosí)",
@@ -6651,7 +6657,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "La Chabela",
@@ -8051,7 +8057,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 23
   },
   {
     "name": "Buenisiima CDMX",
@@ -8575,7 +8581,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6620/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "104.7 Boom FM (Tampico)",
@@ -9532,7 +9539,7 @@
     "streamUrl": "https://stream.zeno.fm/0hg3ff8wsf9uv",
     "logoUrl": "https://radiochureyafm.com/wp-content/uploads/2020/06/cropped-logo-chureya.jpg",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "Alternativa 98.1 FM",
@@ -10129,7 +10136,7 @@
     "streamUrl": "https://stream.zeno.fm/c6ivk9nkbabtv",
     "logoUrl": "https://caferadio98.web.app/img/iconos/256.png",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Https",
@@ -10658,8 +10665,7 @@
     "streamUrl": "https://mediastreamm.com/8156/stream",
     "logoUrl": "https://i0.wp.com/patos.mx/radio/wp-content/uploads/2024/01/radio-patos.webp?fit=200%2C93&ssl=1",
     "genre": "News",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Heraldo radio (Cd. Juarez)",
