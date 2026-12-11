@@ -720,7 +720,8 @@
     "streamUrl": "https://servidor30-3.brlogic.com:7014/live",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lpdoz.png?version=0",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "La Deliciosa Radio",
@@ -881,7 +882,8 @@
     "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEM_FMAAC.aac",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Habana Son Cuba",
@@ -1809,7 +1811,7 @@
     "streamUrl": "https://a13.asurahosting.com/listen/stereo_beam/radio.mp3",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/stereobeam.png?version=463fa9471ea5d1264b2b6886195a5782cd097d19",
     "genre": "General",
-    "bitrate": 208
+    "bitrate": 192
   },
   {
     "name": "Radio SUPERACIÓN ECMC",
@@ -2150,7 +2152,7 @@
     "streamUrl": "https://stream.zeno.fm/78c7xn154v8uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/fusiongrupera889fm.jpeg?version=0ef6313ee0c52b81c3abc114ceddffc792b8186d",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "Cumbias Sonideras",
@@ -2927,7 +2929,7 @@
     "streamUrl": "https://servidor39.brlogic.com:7414/live",
     "logoUrl": "https://station-images-prod.radio-assets.com/175/laqueromantica.png?version=6935de7e15a35d629eb661415d91d403367e5df7",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Neon Radio",
@@ -3094,8 +3096,7 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6674/stream",
     "logoUrl": "https://i.postimg.cc/x1pzfJxn/exa1070.jpg",
     "genre": "Music",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "LA HR 1090 (Puebla)",
@@ -3632,7 +3633,7 @@
     "streamUrl": "https://stream.laut.fm/laondaradio?ref=radiode",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/laonda.png?version=3f73258cb071f256595a2e45276ca9b0507f444f",
     "genre": "General",
-    "bitrate": 80
+    "bitrate": 128
   },
   {
     "name": "Jazz FM CDMX",
@@ -4257,7 +4258,8 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhto",
     "logoUrl": "https://cdn-profiles.tunein.com/s342438/images/logod.png",
     "genre": "Music",
-    "bitrate": 25
+    "bitrate": 25,
+    "offline": true
   },
   {
     "name": "La Gigante 95.3 (Piedras Negras)",
@@ -4709,7 +4711,8 @@
     "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJ_AMAAC.aac",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 32
+    "bitrate": 32,
+    "offline": true
   },
   {
     "name": "La Lupe (Reynosa)",
@@ -5916,7 +5919,8 @@
     "streamUrl": "http://playradio.mx/proxy/wzacatecas?mp=/stream",
     "logoUrl": "https://i.postimg.cc/MpN4xPkK/wradio770.png",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "LA FU 103.3 (Cosamaloapan)",
@@ -6193,7 +6197,7 @@
     "streamUrl": "https://s4.radio.co/s0909bf3ed/listen",
     "logoUrl": "https://www.google.com.mx/url?sa=i&url=https%3A%2F%2Fm.facebook.com%2Feladolforadio%2F&psig=AOvVaw1cZLPRYjLAsETCJ8PbfEPO&ust=1742842488099000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKib5azwoIwDFQAAAAAdAAAAABAE",
     "genre": "Regional",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "Ori Stereo (Orizaba)",
@@ -6318,7 +6322,8 @@
     "streamUrl": "https://playradio.mx/proxy/los40jose?mp=/stream",
     "logoUrl": "https://globalmediarocks.s3-us-west-1.amazonaws.com/uploads/4e4467ce-9612-4935-82cc-77198589967d/PERFIL.jpg",
     "genre": "Sports",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Ley 106.3",
@@ -6409,7 +6414,8 @@
     "streamUrl": "https://kebuenavalla.b-cdn.net/stream",
     "logoUrl": "https://www.globalmedia.mx/assets/favicon/apple-touch-icon-50627671093a9a6a58f7c7bd48806e059ac4b9f9be478b837d62d46fdba7f405.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Magia 93.7 (Xalapa)",
@@ -7254,7 +7260,8 @@
     "streamUrl": "https://playradio.mx/proxy/wvallarta?mp=/stream",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Neta 102.5 (Xalapa)",
@@ -7528,7 +7535,7 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6578/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "La Kebuena 88.9 (Guasave)",
@@ -8114,7 +8121,7 @@
     "streamUrl": "http://us2.internet-radio.com:8387/live",
     "logoUrl": "https://cdn.webrad.io/images/logos/emisoras-com-mx/super-antequera.png",
     "genre": "General",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "Radio Chapultepec 560 (CDMX)",
@@ -8462,14 +8469,15 @@
     "streamUrl": "https://playradio.mx/proxy/wqueretaro?mp=/stream",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Romántica (Delicias)",
     "streamUrl": "http://sigmaradio.stream:9000/index",
     "logoUrl": "https://sigmaradiodelicias.com/wp-content/uploads/2018/08/cropped-favicon-sigmaradio-180x180.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 80
   },
   {
     "name": "102.9 Buenavista Radio (Ciudad Valles)",
@@ -8765,7 +8773,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhgda",
     "logoUrl": "https://backend-audiorama-media.s3.amazonaws.com/2024/10/GUADALAJARA-891.png",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 23
   },
   {
     "name": "Radio Vital (Guadalajara)",
@@ -9342,7 +9350,7 @@
     "streamUrl": "https://stream9.mexiserver.com:8020/stream",
     "logoUrl": "https://kebuenacuernavaca.com/wp-content/uploads/2024/02/Logo-La-KeBuena-105.3-FM-Cuernavaca-central.png",
     "genre": "Regional",
-    "bitrate": 80
+    "bitrate": 64
   },
   {
     "name": "Super Sterio MILED 95.1 FM",
@@ -9489,7 +9497,8 @@
     "streamUrl": "https://playradio.mx/proxy/xhqg?mp=/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s242860/images/logod.png",
     "genre": "Sports",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Gran AW 101.3 FM Monterrey",
@@ -9539,7 +9548,7 @@
     "streamUrl": "https://stream.zeno.fm/0hg3ff8wsf9uv",
     "logoUrl": "https://radiochureyafm.com/wp-content/uploads/2020/06/cropped-logo-chureya.jpg",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "Alternativa 98.1 FM",
@@ -9666,7 +9675,8 @@
     "streamUrl": "https://radios.blumhost.es/8104/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "99.7 Globo (Ciudad Acuña)",
@@ -10199,7 +10209,8 @@
     "streamUrl": "https://playradio.mx/proxy/kebuenav?mp=/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Poderosa (Villahermosa)",
