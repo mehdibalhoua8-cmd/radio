@@ -2894,7 +2894,7 @@
     "streamUrl": "http://stream-289.surfernetwork.com/w2j6dhtr3jmvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Mmo2ZGh0cjNqbXZ2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikt5aDhYUHJOU3VTTW05R3lpWDg5NnciLCJpYXQiOjE3OTM1Nzc3MTUsImV4cCI6MTc5MzU3Nzc3NX0.-5rYbaK5RGGKaV8hotXLPnty8PhiBcRtzx-Qe5VA5bU",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 64
+    "bitrate": 96
   },
   {
     "name": "103.1 Imagen Radio (San Luis Potosí)",
@@ -3633,7 +3633,7 @@
     "streamUrl": "https://stream.laut.fm/laondaradio?ref=radiode",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/laonda.png?version=3f73258cb071f256595a2e45276ca9b0507f444f",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 80
   },
   {
     "name": "Jazz FM CDMX",
@@ -3654,7 +3654,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "La Bonachona Radio",
@@ -4322,7 +4322,8 @@
     "streamUrl": "https://radio.cadenanoticias.com/proxy/morefm989?mp=/morefm989",
     "logoUrl": "https://static.wixstatic.com/media/7e1ad0_c96484bf980b4f18806bca414df4153e~mv2.png/v1/fill/w_180,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/MORE_FM_LogoAlterno_Gricelda.png",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "Radio Atizapán",
@@ -6148,7 +6149,8 @@
     "streamUrl": "https://playradio.mx/proxy/wleon?mp=/stream",
     "logoUrl": "https://thumbnail.anii.io/mx/w-radio-1030-am-guanajuato-mexico.webp",
     "genre": "Sports",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "100.3 Imagen Radio (Laguna)",
@@ -6567,7 +6569,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8068/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Evolución",
@@ -7120,7 +7123,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6684/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "Sensitiva (Maravatio)",
@@ -8121,7 +8125,7 @@
     "streamUrl": "http://us2.internet-radio.com:8387/live",
     "logoUrl": "https://cdn.webrad.io/images/logos/emisoras-com-mx/super-antequera.png",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "Radio Chapultepec 560 (CDMX)",
@@ -8199,7 +8203,7 @@
     "streamUrl": "https://streaming01.shockmedia.com.ar:10949/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 32
+    "bitrate": 36
   },
   {
     "name": "Radio México International",
@@ -8477,7 +8481,7 @@
     "streamUrl": "http://sigmaradio.stream:9000/index",
     "logoUrl": "https://sigmaradiodelicias.com/wp-content/uploads/2018/08/cropped-favicon-sigmaradio-180x180.png",
     "genre": "Music",
-    "bitrate": 80
+    "bitrate": 96
   },
   {
     "name": "102.9 Buenavista Radio (Ciudad Valles)",
@@ -8766,7 +8770,7 @@
     "streamUrl": "https://ssl.sigmaradio.stream:9004/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s148725/images/logod.png",
     "genre": "Music",
-    "bitrate": 75
+    "bitrate": 96
   },
   {
     "name": "GDL 89.1 La Bestia Grupera XHGDA",
@@ -9548,7 +9552,7 @@
     "streamUrl": "https://stream.zeno.fm/0hg3ff8wsf9uv",
     "logoUrl": "https://radiochureyafm.com/wp-content/uploads/2020/06/cropped-logo-chureya.jpg",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "Alternativa 98.1 FM",
@@ -9747,7 +9751,8 @@
     "streamUrl": "http://radio.cadenanoticias.com:8004/morefm989",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "FM Globo Guadalajara",
@@ -10195,7 +10200,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 192
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
@@ -10474,7 +10479,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhkj",
     "logoUrl": "https://i.postimg.cc/YCrw3Pqs/vida897.png",
     "genre": "Music",
-    "bitrate": 24
+    "bitrate": 25
   },
   {
     "name": "Exa FM 102.9 (Tehuacán)",
