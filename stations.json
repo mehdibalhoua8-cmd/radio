@@ -2838,7 +2838,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8138/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s90179/images/logod.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "UP! 92.5.2 (Puebla)",
@@ -3633,7 +3634,7 @@
     "streamUrl": "https://stream.laut.fm/laondaradio?ref=radiode",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/laonda.png?version=3f73258cb071f256595a2e45276ca9b0507f444f",
     "genre": "General",
-    "bitrate": 80
+    "bitrate": 128
   },
   {
     "name": "Jazz FM CDMX",
@@ -4090,7 +4091,8 @@
     "streamUrl": "https://cast.zuperdns.net/8032/stream",
     "logoUrl": "https://i.postimg.cc/L6VKHgk1/zerradio.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "93.1 Bella Música (Tuxtla)",
@@ -4566,7 +4568,7 @@
     "streamUrl": "https://stream-51.zeno.fm/tn3ch5scy38uv?zs=0CgQIimsTR-hHP_HMaSszA",
     "logoUrl": "https://i.postimg.cc/tT5L6c1s/pixeldigitalradio.png",
     "genre": "Music",
-    "bitrate": 48
+    "bitrate": 96
   },
   {
     "name": "Sol FM 101.3 (Atlixco)",
@@ -5447,7 +5449,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -5628,7 +5630,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8300/stream",
     "logoUrl": "https://i.postimg.cc/QxHFjnLk/wradio1049.png",
     "genre": "Religious",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "La Kebuena 98.5 (Acapulco)",
@@ -7581,7 +7584,7 @@
     "streamUrl": "http://stream.zeno.fm/tou6mhyhcueuv",
     "logoUrl": "https://en-vivo.radiozitacuaro.com/images/esencia.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "La Coyotera 102.3 (Gdl)",
@@ -7664,7 +7667,7 @@
     "streamUrl": "https://stream.zeno.fm/bds3sefnuuquv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 56
+    "bitrate": 96
   },
   {
     "name": "JM Radio Mas Tropical",
@@ -7848,7 +7851,7 @@
     "streamUrl": "https://stream.zeno.fm/475h26fvz2quv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 88
+    "bitrate": 128
   },
   {
     "name": "Éxtasis Digital 102.7 FM",
@@ -7876,7 +7879,7 @@
     "streamUrl": "https://stream.zeno.fm/0ssyb808fxquv.aac",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 96
   },
   {
     "name": "Romance 99.5 FM",
@@ -9552,7 +9555,7 @@
     "streamUrl": "https://stream.zeno.fm/0hg3ff8wsf9uv",
     "logoUrl": "https://radiochureyafm.com/wp-content/uploads/2020/06/cropped-logo-chureya.jpg",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "Alternativa 98.1 FM",
@@ -9909,7 +9912,8 @@
     "streamUrl": "https://stream5.mexiserver.com:1007/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s325065/images/logod.jpg",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Morrita 96.1 Los Mochis",
@@ -9952,7 +9956,7 @@
     "streamUrl": "https://stream.zeno.fm/pxsn7t7zfkhvv",
     "logoUrl": "https://static.wixstatic.com/media/c7da22_673fbcf9ced64c7fbf528ed12839c9e6%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/c7da22_673fbcf9ced64c7fbf528ed12839c9e6%7emv2.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Bestia Grupera Puerto Peñasco 93.5 FM",
@@ -10200,7 +10204,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 96
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
@@ -10674,7 +10678,7 @@
     "streamUrl": "https://streaming.shoutcast.com/xhld-radio-costa",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-costa-103-9-fm-autlan-de-navarro-mexico.webp",
     "genre": "News",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Radio Patos",
