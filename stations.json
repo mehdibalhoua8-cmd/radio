@@ -2563,7 +2563,8 @@
     "streamUrl": "https://radio.e-ver.com.mx:8001/live",
     "logoUrl": "https://i.postimg.cc/qM3fT6P7/radiobemba.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "LOS40 98.9 (Veracruz)",
@@ -2930,7 +2931,7 @@
     "streamUrl": "https://servidor39.brlogic.com:7414/live",
     "logoUrl": "https://station-images-prod.radio-assets.com/175/laqueromantica.png?version=6935de7e15a35d629eb661415d91d403367e5df7",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Neon Radio",
@@ -3655,7 +3656,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "La Bonachona Radio",
@@ -3895,7 +3896,7 @@
     "streamUrl": "https://stream.zeno.fm/5ze4urxay98uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lamasprendida.jpeg?version=e1675afc7002512e3ede264658b5ab64f94cfeca",
     "genre": "General",
-    "bitrate": 112
+    "bitrate": 128
   },
   {
     "name": "Radiante FM 91.1",
@@ -5630,8 +5631,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8300/stream",
     "logoUrl": "https://i.postimg.cc/QxHFjnLk/wradio1049.png",
     "genre": "Religious",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 192
   },
   {
     "name": "La Kebuena 98.5 (Acapulco)",
@@ -5694,7 +5694,8 @@
     "streamUrl": "https://stream.zeno.fm/5yaxrwzln6ouv",
     "logoUrl": "https://i.postimg.cc/zDPHsrLb/orejafm1057.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Fest Tehuacán",
@@ -7126,8 +7127,7 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6684/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 48
   },
   {
     "name": "Sensitiva (Maravatio)",
@@ -7667,7 +7667,7 @@
     "streamUrl": "https://stream.zeno.fm/bds3sefnuuquv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 56
   },
   {
     "name": "JM Radio Mas Tropical",
@@ -7794,7 +7794,8 @@
     "streamUrl": "https://sonic01.instainternet.com:8078/stream",
     "logoUrl": "https://static.wixstatic.com/media/eb5eab_1983f2786b704d6186372ff081a10a69~mv2.png",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Rust Radio",
@@ -7851,7 +7852,7 @@
     "streamUrl": "https://stream.zeno.fm/475h26fvz2quv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 88
   },
   {
     "name": "Éxtasis Digital 102.7 FM",
@@ -7879,7 +7880,7 @@
     "streamUrl": "https://stream.zeno.fm/0ssyb808fxquv.aac",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "Romance 99.5 FM",
@@ -8071,7 +8072,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "Buenisiima CDMX",
@@ -8142,7 +8143,7 @@
     "streamUrl": "https://cast1.my-control-panel.com/proxy/exavictoria/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "La Grande de Río Grande",
@@ -8337,7 +8338,7 @@
     "streamUrl": "https://cast1.my-control-panel.com/proxy/cotorra/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Radio De Tabasco",
@@ -8414,7 +8415,7 @@
     "streamUrl": "https://cast1.my-control-panel.com/proxy/lav/stream/;stream.mp3",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "Voz 99.7 (Ciudad Valles)",
@@ -8484,7 +8485,7 @@
     "streamUrl": "http://sigmaradio.stream:9000/index",
     "logoUrl": "https://sigmaradiodelicias.com/wp-content/uploads/2018/08/cropped-favicon-sigmaradio-180x180.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 75
   },
   {
     "name": "102.9 Buenavista Radio (Ciudad Valles)",
@@ -8660,7 +8661,7 @@
     "streamUrl": "https://cast1.my-control-panel.com/proxy/lav/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s344286/images/logod.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "910 Radio Mexicana (Mexicali)",
@@ -8773,7 +8774,7 @@
     "streamUrl": "https://ssl.sigmaradio.stream:9004/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s148725/images/logod.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 80
   },
   {
     "name": "GDL 89.1 La Bestia Grupera XHGDA",
@@ -9798,7 +9799,7 @@
     "streamUrl": "https://cast1.asurahosting.com/proxy/coahuilasaltillo/stream",
     "logoUrl": "https://i.postimg.cc/1z35HV18/coahuilahoyradio1025.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "Radio Madera",
@@ -9912,8 +9913,7 @@
     "streamUrl": "https://stream5.mexiserver.com:1007/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s325065/images/logod.jpg",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Morrita 96.1 Los Mochis",
@@ -10204,7 +10204,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 192
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
@@ -10483,7 +10483,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhkj",
     "logoUrl": "https://i.postimg.cc/YCrw3Pqs/vida897.png",
     "genre": "Music",
-    "bitrate": 25
+    "bitrate": 24
   },
   {
     "name": "Exa FM 102.9 (Tehuacán)",
