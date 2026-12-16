@@ -278,8 +278,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Fórmula Melódica (Guadalajara)": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "HTTP 404",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:La Mejor Cuernavaca": {
     "fails": 0,
@@ -670,8 +672,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Reactor": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "timeout",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:Iheartradio Pop": {
     "fails": 0,
@@ -1860,8 +1864,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Imagen Radio 92.5 (Veracruz)": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "HTTP 401",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:La Caliente 92.1 (Ensenada)": {
     "fails": 14,
@@ -1898,10 +1904,8 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Bella Música 106.7 (Tapachula)": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 503",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:Radio Disney 90.1 (Puebla)": {
     "fails": 0,
@@ -2176,10 +2180,8 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Radio Líder Bajío": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "network: ECONNREFUSED",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:La Mega FM": {
     "fails": 0,
@@ -2268,8 +2270,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:La Poderosa 89.5 (Nogales)": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "HTTP 404",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:Lupe (Zacatecas)": {
     "fails": 12,
@@ -2420,10 +2424,8 @@
     "lastCheck": "2026-12-16"
   },
   "stations.json:Zer Radio": {
-    "fails": 4,
-    "lastOk": "2026-12-11",
-    "lastError": "returns a web page, not audio",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:Super (Colima)": {
     "fails": 0,
@@ -2968,10 +2970,8 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:La Lupe 95.3 (Chetumal)": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 404",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:Radio Crystal 1240 AM (Ciudad Juárez)": {
     "fails": 0,
@@ -3614,8 +3614,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:WRadio Fresnillo 94.3 FM": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "returns a web page, not audio",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:Exa FM 104.1 (Ensenada)": {
     "fails": 0,
@@ -3986,8 +3988,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Studio 89.9 (Nogales)": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "HTTP 404",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:93.3 Crystal (Toluca)": {
     "fails": 0,
@@ -4270,8 +4274,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Digital 89 89.5 (Tonalá)": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "HTTP 401",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:Marco Ml": {
     "fails": 0,
@@ -4844,8 +4850,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Frecuencia Radikal MX": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "HTTP 404",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:Radio Sensacion 106.9 FM": {
     "fails": 0,
@@ -5124,10 +5132,8 @@
     "lastCheck": "2026-12-16"
   },
   "stations.json:CLN 100.9 La Plebona XHCSJQ": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 404",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:910 Radio Mexicana (Mexicali)": {
     "fails": 0,
@@ -5384,10 +5390,8 @@
     "lastCheck": "2026-12-16"
   },
   "stations.json:La Ke Buena Puebla": {
-    "fails": 1,
-    "lastOk": "2026-12-14",
-    "lastError": "HTTP 404",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:Ultra 90.1 FM reynosa/RGV": {
     "fails": 0,
@@ -5620,10 +5624,8 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:107.9 W Radio (Querétaro)": {
-    "fails": 6,
-    "lastOk": "2026-12-09",
-    "lastError": "HTTP 404",
-    "lastCheck": "2026-12-16"
+    "fails": 0,
+    "lastOk": "2026-12-16"
   },
   "stations.json:Radio Tlaxcala": {
     "fails": 0,
@@ -6342,8 +6344,10 @@
     "lastOk": "2026-12-16"
   },
   "stations.json:Kiss": {
-    "fails": 0,
-    "lastOk": "2026-12-16"
+    "fails": 1,
+    "lastOk": "2026-12-16",
+    "lastError": "HTTP 404",
+    "lastCheck": "2026-12-16"
   },
   "stations.json:Lokura FM Grupera Ixtapan De La Sal 99.5 FM": {
     "fails": 0,

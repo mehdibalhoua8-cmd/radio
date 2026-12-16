@@ -1018,7 +1018,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -2895,7 +2895,7 @@
     "streamUrl": "http://stream-289.surfernetwork.com/w2j6dhtr3jmvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3Mmo2ZGh0cjNqbXZ2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikt5aDhYUHJOU3VTTW05R3lpWDg5NnciLCJpYXQiOjE3OTM1Nzc3MTUsImV4cCI6MTc5MzU3Nzc3NX0.-5rYbaK5RGGKaV8hotXLPnty8PhiBcRtzx-Qe5VA5bU",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "103.1 Imagen Radio (San Luis Potosí)",
@@ -4091,8 +4091,7 @@
     "streamUrl": "https://cast.zuperdns.net/8032/stream",
     "logoUrl": "https://i.postimg.cc/L6VKHgk1/zerradio.jpg",
     "genre": "Music",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "93.1 Bella Música (Tuxtla)",
@@ -4567,7 +4566,7 @@
     "streamUrl": "https://stream-51.zeno.fm/tn3ch5scy38uv?zs=0CgQIimsTR-hHP_HMaSszA",
     "logoUrl": "https://i.postimg.cc/tT5L6c1s/pixeldigitalradio.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 48
   },
   {
     "name": "Sol FM 101.3 (Atlixco)",
@@ -5314,7 +5313,7 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6672/stream/1/",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lazcancun.png?version=90a10390e4316bd5f835ee954de724afc3f20dfe",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "Pop FM",
@@ -5433,7 +5432,7 @@
     "streamUrl": "https://stream.zeno.fm/ktezveaxxjzvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s325459/images/logod.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 320
   },
   {
     "name": "Radio Sensacional Digital",
@@ -6527,7 +6526,7 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6672/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "Escuchaz",
@@ -8067,7 +8066,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 23
   },
   {
     "name": "Buenisiima CDMX",
@@ -9499,8 +9498,7 @@
     "streamUrl": "https://playradio.mx/proxy/xhqg?mp=/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s242860/images/logod.png",
     "genre": "Sports",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Gran AW 101.3 FM Monterrey",
@@ -10477,7 +10475,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhkj",
     "logoUrl": "https://i.postimg.cc/YCrw3Pqs/vida897.png",
     "genre": "Music",
-    "bitrate": 25
+    "bitrate": 23
   },
   {
     "name": "Exa FM 102.9 (Tehuacán)",
