@@ -1018,7 +1018,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 112
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -2781,8 +2781,7 @@
     "streamUrl": "https://stream.freepi.io:8202/stream",
     "logoUrl": "https://i.postimg.cc/RFYpnLwQ/boomfm915.webp",
     "genre": "Regional",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "Nofm Radio (CDMX)",
@@ -3626,7 +3625,7 @@
     "streamUrl": "https://radiosonline.radiolidermexico.com/8004/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radio-lider-bajio.png?version=784fd9ea15f83cc076ade66a7d3526167ec33307",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 104
   },
   {
     "name": "La Onda Morelia",
@@ -5918,7 +5917,8 @@
     "streamUrl": "http://playradio.mx/proxy/wzacatecas?mp=/stream",
     "logoUrl": "https://i.postimg.cc/MpN4xPkK/wradio770.png",
     "genre": "Religious",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "LA FU 103.3 (Cosamaloapan)",
@@ -6776,7 +6776,7 @@
     "streamUrl": "https://s43.myradiostream.com:22226/listen.mp3",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 384
+    "bitrate": 96
   },
   {
     "name": "La Mexicana 93.3 FM Los Mochis",
@@ -8361,7 +8361,8 @@
     "streamUrl": "https://sh.fl-us.audio-stream.com/proxy/cledez02?mp=/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Rock Alive Radio",
@@ -9206,7 +9207,8 @@
     "streamUrl": "https://sp3.servidorrprivado.com:10840/stream",
     "logoUrl": "https://i.postimg.cc/HnhPXfQG/lazapoteca.jpg",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Super Stereo Miled 98.9 FM Toluca",
@@ -9417,7 +9419,7 @@
     "streamUrl": "https://stream.zeno.fm/cq155y9exzzuv?1729138903337",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 32
   },
   {
     "name": "Exa FM 107.1 (Piedras Negras)",
@@ -9501,7 +9503,8 @@
     "streamUrl": "https://playradio.mx/proxy/xhqg?mp=/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s242860/images/logod.png",
     "genre": "Sports",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Gran AW 101.3 FM Monterrey",
@@ -9794,7 +9797,7 @@
     "streamUrl": "https://cast1.asurahosting.com/proxy/coahuilasaltillo/stream",
     "logoUrl": "https://i.postimg.cc/1z35HV18/coahuilahoyradio1025.png",
     "genre": "News",
-    "bitrate": 64
+    "bitrate": 24
   },
   {
     "name": "Radio Madera",
@@ -10199,7 +10202,8 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
@@ -10478,7 +10482,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhkj",
     "logoUrl": "https://i.postimg.cc/YCrw3Pqs/vida897.png",
     "genre": "Music",
-    "bitrate": 23
+    "bitrate": 25
   },
   {
     "name": "Exa FM 102.9 (Tehuacán)",
@@ -10680,7 +10684,7 @@
     "streamUrl": "https://mediastreamm.com/8156/stream",
     "logoUrl": "https://i0.wp.com/patos.mx/radio/wp-content/uploads/2024/01/radio-patos.webp?fit=200%2C93&ssl=1",
     "genre": "News",
-    "bitrate": 144
+    "bitrate": 128
   },
   {
     "name": "Heraldo radio (Cd. Juarez)",
@@ -10693,8 +10697,7 @@
     "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEBT.mp3",
     "logoUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/bm-vv6fjeqMl41InifdJsWvSe0Z6-gOiaGVosI4MaEc/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNDBlNTdmMzQtNDhjNy00ODlmLTkwYTYtMDAxYzJkNTJiY2JmL2ltYWdlLz91PTE3NzAwNDUwMzUwMDA.webp",
     "genre": "News",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "Radio Universidad (UAdeC)",
