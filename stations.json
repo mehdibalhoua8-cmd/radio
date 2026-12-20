@@ -1210,7 +1210,8 @@
     "streamUrl": "https://laarrasadora-zikoxweb2.radioca.st/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/laarrasadora.png?version=1330d74454adb1484864349b7c3a6c88bad67c8e",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "WA Radio Mexico",
@@ -1395,7 +1396,8 @@
     "streamUrl": "https://stream.zeno.fm/zpd5he3sz7zuv",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "La Mexicana 104.9 (Ciudad Guzmán)",
@@ -2589,7 +2591,8 @@
     "streamUrl": "https://envivo.uabc.mx/stream",
     "logoUrl": "https://i.postimg.cc/4NNrhm3b/uabcradio.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "+Exclusively Shakira",
@@ -3618,7 +3621,8 @@
     "streamUrl": "https://stream.zeno.fm/uzejcai7evcvv",
     "logoUrl": "https://i.postimg.cc/W1MPH21N/romantica931.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Líder Bajío",
@@ -4620,7 +4624,8 @@
     "streamUrl": "https://sonic.sistemahost.es/8032/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radioemisor.png?version=659dd4ba6184e2388fd1173f3ba586b428827bb5",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Stereo Love 2012",
@@ -5458,7 +5463,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8202/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 224
+    "bitrate": 224,
+    "offline": true
   },
   {
     "name": "Soy FM 93.9 (Tuxpan)",
@@ -7024,7 +7030,7 @@
     "streamUrl": "https://stream.zeno.fm/un70ecww91zuv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 56
+    "bitrate": 48
   },
   {
     "name": "JM Radio 80s y 90s",
@@ -7135,8 +7141,7 @@
     "streamUrl": "http://streamingcwsradio10.com:9346/;",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/XHNAL_digital89_logo.png",
     "genre": "News",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 48
   },
   {
     "name": "Super (Chilpancingo)",
@@ -7404,7 +7409,8 @@
     "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHECDFMAAC.aac",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "La Que Manda (Caborca)",
@@ -9137,7 +9143,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8060/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Génesis 98.1 FM",
@@ -9151,7 +9158,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8224/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 160
+    "bitrate": 160,
+    "offline": true
   },
   {
     "name": "Kiss-Black",
@@ -9419,7 +9427,7 @@
     "streamUrl": "https://stream.zeno.fm/cq155y9exzzuv?1729138903337",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 32
+    "bitrate": 128
   },
   {
     "name": "Exa FM 107.1 (Piedras Negras)",
@@ -9797,7 +9805,7 @@
     "streamUrl": "https://cast1.asurahosting.com/proxy/coahuilasaltillo/stream",
     "logoUrl": "https://i.postimg.cc/1z35HV18/coahuilahoyradio1025.png",
     "genre": "News",
-    "bitrate": 24
+    "bitrate": 64
   },
   {
     "name": "Radio Madera",
@@ -10202,8 +10210,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
