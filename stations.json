@@ -1018,7 +1018,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 112
+    "bitrate": 160
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -1333,7 +1333,8 @@
     "streamUrl": "https://cast.zuperdns.net/8022/stream/",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Mix en Vivo",
@@ -1909,7 +1910,8 @@
     "streamUrl": "https://stream.zeno.fm/1qhuwrman5zuv",
     "logoUrl": "https://cdn-profiles.tunein.com/s8302/images/logog.jpg",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "La Raza (Los Reyes)",
@@ -4092,7 +4094,8 @@
     "streamUrl": "https://cast.zuperdns.net/8032/stream",
     "logoUrl": "https://i.postimg.cc/L6VKHgk1/zerradio.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "93.1 Bella Música (Tuxtla)",
@@ -4561,7 +4564,8 @@
     "streamUrl": "https://cast.zuperdns.net/8004/stream/",
     "logoUrl": "https://i.postimg.cc/jSyVVVHm/larancherita985.jpg",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Mix 100.3 FM HD Tacambaro (Tacámbaro)",
@@ -5519,7 +5523,8 @@
     "streamUrl": "https://streaming0103.sonicpanelradio.com/8144/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/otakusdream.png?version=0bca6a278e9f1fdd09d7ff24b6c9d096e45f157b",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "Radio Mezcalito",
@@ -5893,7 +5898,7 @@
     "streamUrl": "https://stream.zeno.fm/5xptpdq1sy8uv",
     "logoUrl": "https://www.radiozitacuaro.com/favicon.ico",
     "genre": "Regional",
-    "bitrate": 160
+    "bitrate": 128
   },
   {
     "name": "100.3 Exa FM (Campeche)",
@@ -7028,7 +7033,7 @@
     "streamUrl": "https://stream.zeno.fm/un70ecww91zuv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 48
+    "bitrate": 128
   },
   {
     "name": "JM Radio 80s y 90s",
@@ -7358,7 +7363,8 @@
     "streamUrl": "http://stream.zeno.fm/120c3dx8z4zuv",
     "logoUrl": "https://pasion.fm/images/logo.png",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "LOS40 Taxco",
@@ -7771,8 +7777,7 @@
     "streamUrl": "https://s5.mexside.net:8000/stream?type=http&nocache=3/;type=mp3",
     "logoUrl": "https://i.postimg.cc/LsFyGjQW/masradio.png",
     "genre": "Music",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Candela (Morelia)",
@@ -8206,7 +8211,7 @@
     "streamUrl": "https://streaming01.shockmedia.com.ar:10949/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 36
+    "bitrate": 32
   },
   {
     "name": "Radio México International",
@@ -8330,15 +8335,15 @@
     "streamUrl": "https://stream.zeno.fm/rkh7xul6uf8vv",
     "logoUrl": "https://radioenvivo.com.mx/uploads/img/estereo-romance-la-paz.png",
     "genre": "Music",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "La Cotorra 101.7 FM Ciudad Victoria",
     "streamUrl": "https://cast1.my-control-panel.com/proxy/cotorra/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "La Radio De Tabasco",
@@ -8366,8 +8371,7 @@
     "streamUrl": "https://sh.fl-us.audio-stream.com/proxy/cledez02?mp=/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Rock Alive Radio",
@@ -8782,7 +8786,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhgda",
     "logoUrl": "https://backend-audiorama-media.s3.amazonaws.com/2024/10/GUADALAJARA-891.png",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "Radio Vital (Guadalajara)",
@@ -9409,7 +9413,8 @@
     "streamUrl": "https://app.sonicpanelradio.com:8406/live",
     "logoUrl": "https://cdn-profiles.tunein.com/s182856/images/logod.png",
     "genre": "Regional",
-    "bitrate": 112
+    "bitrate": 112,
+    "offline": true
   },
   {
     "name": "La Invasora Ciudad Obregón 90.5 FM",
@@ -9558,7 +9563,7 @@
     "streamUrl": "https://stream.zeno.fm/0hg3ff8wsf9uv",
     "logoUrl": "https://radiochureyafm.com/wp-content/uploads/2020/06/cropped-logo-chureya.jpg",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "Alternativa 98.1 FM",
@@ -9807,8 +9812,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7113/;",
     "logoUrl": "",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Gran Aw 1280 (Mty)",
@@ -10193,7 +10197,8 @@
     "streamUrl": "https://cast.zuperdns.net/8018/stream/",
     "logoUrl": "https://grupozer.mx/images/portada/logos/804.png",
     "genre": "Music",
-    "bitrate": 56
+    "bitrate": 56,
+    "offline": true
   },
   {
     "name": "Joya 101.7 (Tuxtla)",
