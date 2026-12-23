@@ -1018,7 +1018,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 160
+    "bitrate": 128
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -1799,7 +1799,7 @@
     "streamUrl": "https://radios.blumhost.es/8126/;",
     "logoUrl": "https://i.postimg.cc/PrXxJ9wk/radiovariedades.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "W Radio 92.9 (Xalapa)",
@@ -2793,7 +2793,8 @@
     "streamUrl": "https://s2.voscast.com:8163/stream",
     "logoUrl": "https://i.postimg.cc/Hx08h5Qt/nofmradio.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Tropicalísima 1350 AM",
@@ -3658,7 +3659,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 112
   },
   {
     "name": "La Bonachona Radio",
@@ -4468,7 +4469,8 @@
     "streamUrl": "https://cento02.mipanelradio.com/proxy/miguela1?mp=/stream/",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Activa 100.5 (Yuriria)",
@@ -4740,7 +4742,8 @@
     "streamUrl": "https://stream9.mexiserver.com/8420/stream",
     "logoUrl": "https://static.wixstatic.com/media/e6c807_0d006d30dcc14ce0bf46f12dfd1d54de~mv2.jpg/v1/crop/x_0,y_0,w_3150,h_870/fill/w_979,h_270,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/WEB%202023.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Radio Cuenca de la Independencia",
@@ -5523,8 +5526,7 @@
     "streamUrl": "https://streaming0103.sonicpanelradio.com/8144/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/otakusdream.png?version=0bca6a278e9f1fdd09d7ff24b6c9d096e45f157b",
     "genre": "General",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Radio Mezcalito",
@@ -6073,7 +6075,8 @@
     "streamUrl": "https://stream9.mexiserver.com:8114/;",
     "logoUrl": "https://cdn-profiles.tunein.com/s325065/images/logod.jpg",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Q (Villahermosa)",
@@ -6673,7 +6676,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "La Chabela",
@@ -7026,7 +7029,7 @@
     "streamUrl": "https://stream.zeno.fm/uwvn15eu01zuv",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 56
+    "bitrate": 128
   },
   {
     "name": "Capitan 95",
@@ -7144,7 +7147,8 @@
     "streamUrl": "http://streamingcwsradio10.com:9346/;",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/XHNAL_digital89_logo.png",
     "genre": "News",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "Super (Chilpancingo)",
@@ -7990,7 +7994,7 @@
     "streamUrl": "https://audiostreaming.luz.network/stream/2/;",
     "logoUrl": "https://blob.luznoticias.mx/img/rediseno/vintage1013.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 224
   },
   {
     "name": "99.5 Vida Azul (Tuxpan)",
@@ -8342,8 +8346,7 @@
     "streamUrl": "https://cast1.my-control-panel.com/proxy/cotorra/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "La Radio De Tabasco",
@@ -9159,7 +9162,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8224/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 160
   },
   {
     "name": "Kiss-Black",
@@ -9740,7 +9743,7 @@
     "streamUrl": "https://stream20.usastreams.com:8070/stream",
     "logoUrl": "https://www.lacomadre1017.com/wp-content/uploads/2025/11/logo_comadre-1.png",
     "genre": "Regional",
-    "bitrate": 112
+    "bitrate": 40
   },
   {
     "name": "Exosfera Radio",
@@ -9919,8 +9922,7 @@
     "streamUrl": "https://stream5.mexiserver.com:1007/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s325065/images/logod.jpg",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Morrita 96.1 Los Mochis",
@@ -10162,7 +10164,7 @@
     "streamUrl": "https://stream.zeno.fm/c6ivk9nkbabtv",
     "logoUrl": "https://caferadio98.web.app/img/iconos/256.png",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Https",
@@ -10491,7 +10493,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhkj",
     "logoUrl": "https://i.postimg.cc/YCrw3Pqs/vida897.png",
     "genre": "Music",
-    "bitrate": 25
+    "bitrate": 24
   },
   {
     "name": "Exa FM 102.9 (Tehuacán)",
