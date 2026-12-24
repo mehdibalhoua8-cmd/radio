@@ -691,7 +691,7 @@
     "streamUrl": "https://radio.lafetvradio.com/listen/lafetvradio/radio.mp3",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lafetvradio.png?version=0",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "Musiquilla Radio",
@@ -1390,7 +1390,8 @@
     "streamUrl": "https://live.zuperdns.net/9730/stream/;stream.mp3",
     "logoUrl": "https://cdn.mytuner.mobi/static/ctr/images/country/mx.png",
     "genre": "Regional",
-    "bitrate": 80
+    "bitrate": 80,
+    "offline": true
   },
   {
     "name": "La Grupera (Puebla)",
@@ -1890,7 +1891,8 @@
     "streamUrl": "https://streamingcwsradio30.com:7184/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s12599/images/logod.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Arroba FM 88.5 (Chihuahua)",
@@ -1953,7 +1955,7 @@
     "streamUrl": "https://sonicpanel.totalstreaming.net/8064/stream",
     "logoUrl": "https://i.postimg.cc/cCjWf28L/lamorenafm.png",
     "genre": "Regional",
-    "bitrate": 72
+    "bitrate": 64
   },
   {
     "name": "Radio Mundo 89.3 (Mérida)",
@@ -3659,7 +3661,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 112
+    "bitrate": 128
   },
   {
     "name": "La Bonachona Radio",
@@ -3850,7 +3852,8 @@
     "streamUrl": "https://cast.zuperdns.net/8030/stream/",
     "logoUrl": "https://cdn-profiles.tunein.com/s141437/images/logod.png",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "+Exclusively Ariana Grande",
@@ -4222,7 +4225,8 @@
     "streamUrl": "https://live.zuperdns.net/6961/stream/;stream.mp3",
     "logoUrl": "https://grupozer.mx/images/portada/logos/403.png",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Alegría Mexicana 90.1 (La Paz)",
@@ -4236,7 +4240,7 @@
     "streamUrl": "https://stream20.usastreams.com/8054/stream",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/287/la-99-fm.13dfbf8e.jpg",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Apostolicus 1370 (Gdl)",
@@ -4616,7 +4620,7 @@
     "streamUrl": "https://stream.zeno.fm/0snf1r835k0uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/freeaktivo.png?version=c15c4227378060ead10d6999928f75cc7dd952a6",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Classic Rock Fire",
@@ -4742,8 +4746,7 @@
     "streamUrl": "https://stream9.mexiserver.com/8420/stream",
     "logoUrl": "https://static.wixstatic.com/media/e6c807_0d006d30dcc14ce0bf46f12dfd1d54de~mv2.jpg/v1/crop/x_0,y_0,w_3150,h_870/fill/w_979,h_270,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/WEB%202023.jpg",
     "genre": "Music",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Radio Cuenca de la Independencia",
@@ -5972,7 +5975,8 @@
     "streamUrl": "https://cast.zuperdns.net/8014/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 24
+    "bitrate": 24,
+    "offline": true
   },
   {
     "name": "91.3 Exa FM (Córdoba)",
@@ -6279,7 +6283,8 @@
     "streamUrl": "https://live.zuperdns.net/9990/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s90253/images/logod.png",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "El Heraldo Radio 99.7 (Mty)",
@@ -6579,8 +6584,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8068/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Radio Evolución",
@@ -6965,7 +6969,7 @@
     "streamUrl": "https://secure.radiorama.mx:2073/",
     "logoUrl": "https://cdn-profiles.tunein.com/s356741/images/logod.jpg",
     "genre": "News",
-    "bitrate": 64
+    "bitrate": 32
   },
   {
     "name": "Switch 105.9 Ciudad Juárez",
@@ -7676,7 +7680,7 @@
     "streamUrl": "https://stream.zeno.fm/bds3sefnuuquv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 56
+    "bitrate": 128
   },
   {
     "name": "JM Radio Mas Tropical",
@@ -7860,7 +7864,7 @@
     "streamUrl": "https://stream.zeno.fm/475h26fvz2quv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 88
+    "bitrate": 128
   },
   {
     "name": "Éxtasis Digital 102.7 FM",
@@ -7888,7 +7892,7 @@
     "streamUrl": "https://stream.zeno.fm/0ssyb808fxquv.aac",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 128
   },
   {
     "name": "Romance 99.5 FM",
@@ -8080,7 +8084,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 23
   },
   {
     "name": "Buenisiima CDMX",
@@ -8215,7 +8219,7 @@
     "streamUrl": "https://streaming01.shockmedia.com.ar:10949/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 32
+    "bitrate": 36
   },
   {
     "name": "Radio México International",
@@ -8782,7 +8786,7 @@
     "streamUrl": "https://ssl.sigmaradio.stream:9004/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s148725/images/logod.png",
     "genre": "Music",
-    "bitrate": 75
+    "bitrate": 96
   },
   {
     "name": "GDL 89.1 La Bestia Grupera XHGDA",
@@ -9218,8 +9222,7 @@
     "streamUrl": "https://sp3.servidorrprivado.com:10840/stream",
     "logoUrl": "https://i.postimg.cc/HnhPXfQG/lazapoteca.jpg",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Super Stereo Miled 98.9 FM Toluca",
@@ -9743,7 +9746,7 @@
     "streamUrl": "https://stream20.usastreams.com:8070/stream",
     "logoUrl": "https://www.lacomadre1017.com/wp-content/uploads/2025/11/logo_comadre-1.png",
     "genre": "Regional",
-    "bitrate": 40
+    "bitrate": 112
   },
   {
     "name": "Exosfera Radio",
@@ -10157,14 +10160,15 @@
     "streamUrl": "https://streamingcwsradio30.com:7051/;",
     "logoUrl": "https://www.sizart.org.mx/templates/shaper_soccer/images/favicon.ico",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "Cafe Radio Pacayal",
     "streamUrl": "https://stream.zeno.fm/c6ivk9nkbabtv",
     "logoUrl": "https://caferadio98.web.app/img/iconos/256.png",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Https",
