@@ -212,7 +212,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7008/;",
     "logoUrl": "https://i.ibb.co/dLccPSf/tuestacion.png",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 104
   },
   {
     "name": "¡Que Viva México!",
@@ -1842,7 +1842,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com:8132/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/nowmusicradio.png?version=9858a175954f5e03a9b312cb5a53124149254c71",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 320
   },
   {
     "name": "Indomable",
@@ -2156,7 +2156,7 @@
     "streamUrl": "https://stream.zeno.fm/78c7xn154v8uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/fusiongrupera889fm.jpeg?version=0ef6313ee0c52b81c3abc114ceddffc792b8186d",
     "genre": "Regional",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "Cumbias Sonideras",
@@ -2310,7 +2310,7 @@
     "streamUrl": "https://streamingcwsradio30.com/8016/stream/1/;",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-alternativa-98-1-fm-aguascalientes.webp",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 96
   },
   {
     "name": "Coahuila Radio 89.7 (Saltillo)",
@@ -3661,7 +3661,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Bonachona Radio",
@@ -4240,7 +4240,7 @@
     "streamUrl": "https://stream20.usastreams.com/8054/stream",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/287/la-99-fm.13dfbf8e.jpg",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Apostolicus 1370 (Gdl)",
@@ -4332,8 +4332,7 @@
     "streamUrl": "https://radio.cadenanoticias.com/proxy/morefm989?mp=/morefm989",
     "logoUrl": "https://static.wixstatic.com/media/7e1ad0_c96484bf980b4f18806bca414df4153e~mv2.png/v1/fill/w_180,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/MORE_FM_LogoAlterno_Gricelda.png",
     "genre": "Music",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 192
   },
   {
     "name": "Radio Atizapán",
@@ -4634,8 +4633,7 @@
     "streamUrl": "https://sonic.sistemahost.es/8032/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radioemisor.png?version=659dd4ba6184e2388fd1173f3ba586b428827bb5",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Stereo Love 2012",
@@ -5459,7 +5457,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -6079,8 +6077,7 @@
     "streamUrl": "https://stream9.mexiserver.com:8114/;",
     "logoUrl": "https://cdn-profiles.tunein.com/s325065/images/logod.jpg",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "La Q (Villahermosa)",
@@ -7151,8 +7148,7 @@
     "streamUrl": "http://streamingcwsradio10.com:9346/;",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/XHNAL_digital89_logo.png",
     "genre": "News",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 48
   },
   {
     "name": "Super (Chilpancingo)",
@@ -7583,7 +7579,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7008/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s47102/images/logod.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 104
   },
   {
     "name": "98.5 Exa FM (Tuxtla)",
@@ -9576,7 +9572,7 @@
     "streamUrl": "http://www.streamingcwsradio30.com:8016/;",
     "logoUrl": "https://ryta.com.mx/wp-content/uploads/2023/05/logo-favicon.png",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 96
   },
   {
     "name": "Shamanic Radio Art",
@@ -9767,8 +9763,7 @@
     "streamUrl": "http://radio.cadenanoticias.com:8004/morefm989",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 192
   },
   {
     "name": "FM Globo Guadalajara",
@@ -10497,7 +10492,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhkj",
     "logoUrl": "https://i.postimg.cc/YCrw3Pqs/vida897.png",
     "genre": "Music",
-    "bitrate": 24
+    "bitrate": 26
   },
   {
     "name": "Exa FM 102.9 (Tehuacán)",
