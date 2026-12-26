@@ -212,7 +212,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7008/;",
     "logoUrl": "https://i.ibb.co/dLccPSf/tuestacion.png",
     "genre": "General",
-    "bitrate": 104
+    "bitrate": 96
   },
   {
     "name": "¡Que Viva México!",
@@ -797,7 +797,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6636/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Radioactivo 98 1/2 FM (CDMX)",
@@ -1074,7 +1075,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6574/rmx",
     "logoUrl": "https://cdn-profiles.tunein.com/s342567/images/logod.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Noticias y Deportes 1330 (Los Ángeles)",
@@ -1176,7 +1178,8 @@
     "streamUrl": "https://cdn1.onstream.audio/proxy/xeco/stream",
     "logoUrl": "https://kuasark.com/files/stations-logos/romantica-ciudad-de-mexico-1380-am-xeco-am-radiorama-ciudad-de-mexico.png",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Cumbia",
@@ -1312,7 +1315,8 @@
     "streamUrl": "http://s1.audiorama.mx:6678/stream",
     "logoUrl": "https://i.postimg.cc/9095cqQw/Buenisiima-1530.png",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Sounds of Yesterday",
@@ -1460,7 +1464,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6592/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Radio Universidad 88.1 (Chihuahua)",
@@ -1605,7 +1610,8 @@
     "streamUrl": "https://stream-288.surfernetwork.com/p45k5uz5dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwNDVrNXV6NWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVGREVhY3JJVFJ1UmpyQ2dyZEVuSEEiLCJpYXQiOjE3OTM0OTkxNjgsImV4cCI6MTc5MzQ5OTIyOH0.vk09ZH11zPi6f7BW93rLal0qg4V7TZ7m2HwN8MXhX2A",
     "logoUrl": "https://static-media.streema.com/media/cache/de/53/de5362728a4c73f5b6fbaf2c807971e5.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "D99 98.9 (MTY)",
@@ -2079,14 +2085,16 @@
     "streamUrl": "https://radioforte.com/8010/sonidoestrella",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s91350g.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "BUENISIIMA 1530 y 1590 (CDMX)",
     "streamUrl": "http://s1.audiorama.mx:6648/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "+Exclusively Adele",
@@ -2367,7 +2375,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6670/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s342572/images/logod.png",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Kiss FM (Campeche)",
@@ -2415,7 +2424,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6594/stream",
     "logoUrl": "https://i.postimg.cc/Wp55J8XK/buenisiima850.webp",
     "genre": "News",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "La Ranchera de Cuauhtémoc",
@@ -2504,7 +2514,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6584/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Maxima 88.5 (Veracruz)",
@@ -2532,7 +2543,8 @@
     "streamUrl": "https://cdn1.onstream.audio/proxy/xhpcdc/stream",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-bandolera-92-3-fm-ciudad-del-carmen-mexico.webp",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "LOS40 96.9 (Mérida)",
@@ -3159,7 +3171,8 @@
     "streamUrl": "https://live.zuperdns.net/1961/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s327478/images/logod.png",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 24,
+    "offline": true
   },
   {
     "name": "JM Radio Instrumental Relax",
@@ -3291,7 +3304,8 @@
     "streamUrl": "https://streamingcwsradio30.com:7056/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s91296/images/logod.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Radio Mexicana (Villahermosa)",
@@ -3788,7 +3802,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6606/stream",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-buenisiima-103-9-fm-acapulco-mexico.webp",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Mas Que Radio 90.1 (Aguascalientes)",
@@ -4091,7 +4106,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6644/stream",
     "logoUrl": "https://www.facebook.com/favicon.ico",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Zer Radio",
@@ -4268,7 +4284,8 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhto",
     "logoUrl": "https://cdn-profiles.tunein.com/s342438/images/logod.png",
     "genre": "Music",
-    "bitrate": 24
+    "bitrate": 24,
+    "offline": true
   },
   {
     "name": "La Gigante 95.3 (Piedras Negras)",
@@ -5324,7 +5341,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6672/stream/1/",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/lazcancun.png?version=90a10390e4316bd5f835ee954de724afc3f20dfe",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Pop FM",
@@ -5506,7 +5524,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6650/;stream",
     "logoUrl": "https://www.audioramachihuahua.mx/images/favicon.ico",
     "genre": "News",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "103.1 Amor (León)",
@@ -5873,7 +5892,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6632/;stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Ciudadana 660 AM (XEDTL) IMER",
@@ -6111,7 +6131,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6608/super",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Coahuila Hoy 93.1 FM",
@@ -6400,7 +6421,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6576/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Siempre 101.3 FM Los Mochis",
@@ -6539,7 +6561,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6672/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Escuchaz",
@@ -6677,7 +6700,8 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 24
+    "bitrate": 24,
+    "offline": true
   },
   {
     "name": "La Chabela",
@@ -6889,7 +6913,8 @@
     "streamUrl": "http://s1.audiorama.mx:6628/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s87735/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "+2ToneRoom Radio (GDL)",
@@ -6917,7 +6942,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6634/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s246084/images/logog.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Latidos FM 89.7 (Chetumal)",
@@ -7030,7 +7056,7 @@
     "streamUrl": "https://stream.zeno.fm/uwvn15eu01zuv",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 56
   },
   {
     "name": "Capitan 95",
@@ -7134,7 +7160,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6684/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "Sensitiva (Maravatio)",
@@ -7155,7 +7182,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6616/super",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "La Morrita 95.3 (El Fuerte)",
@@ -7452,7 +7480,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6680/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Antena",
@@ -7551,7 +7580,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6578/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Kebuena 88.9 (Guasave)",
@@ -7579,7 +7609,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7008/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s47102/images/logod.jpg",
     "genre": "Music",
-    "bitrate": 104
+    "bitrate": 96
   },
   {
     "name": "98.5 Exa FM (Tuxtla)",
@@ -7676,7 +7706,7 @@
     "streamUrl": "https://stream.zeno.fm/bds3sefnuuquv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 56
   },
   {
     "name": "JM Radio Mas Tropical",
@@ -7796,7 +7826,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6632/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Radio Cuartos Cuadrados",
@@ -7860,7 +7891,7 @@
     "streamUrl": "https://stream.zeno.fm/475h26fvz2quv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 88
   },
   {
     "name": "Éxtasis Digital 102.7 FM",
@@ -7888,7 +7919,7 @@
     "streamUrl": "https://stream.zeno.fm/0ssyb808fxquv.aac",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "Romance 99.5 FM",
@@ -8080,14 +8111,16 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 23,
+    "offline": true
   },
   {
     "name": "Buenisiima CDMX",
     "streamUrl": "https://ss1.audiorama.com.mx:6678/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Lobos FM Culiacán",
@@ -8123,7 +8156,8 @@
     "streamUrl": "http://s1.audiorama.mx:6628/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Raza 89.3 FM Ciudad Victoria",
@@ -8215,7 +8249,7 @@
     "streamUrl": "https://streaming01.shockmedia.com.ar:10949/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 36
+    "bitrate": 32
   },
   {
     "name": "Radio México International",
@@ -8606,7 +8640,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6620/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "104.7 Boom FM (Tampico)",
@@ -8676,7 +8711,8 @@
     "streamUrl": "https://cdn1.onstream.audio/proxy/xeao/stream",
     "logoUrl": "https://i.postimg.cc/vmW66mW7/radiomexicana.jpg",
     "genre": "Regional",
-    "bitrate": 48
+    "bitrate": 48,
+    "offline": true
   },
   {
     "name": "CLN 100.9 La Plebona XHCSJQ",
@@ -8966,7 +9002,8 @@
     "streamUrl": "https://streamingcwsradio30.com:7057/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Terminalcoyoacan",
@@ -9078,7 +9115,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8250/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Reverenda FM",
@@ -9387,7 +9425,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6586/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "@FM (Celaya)",
@@ -9458,7 +9497,8 @@
     "streamUrl": "http://mi-radio.stream:6660/stream",
     "logoUrl": "https://i.iheart.com/v3/re/assets.streams/67d1db94f41774e5ba58cf96",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "La Mejor Los Mochis 90.9 FM",
@@ -9479,7 +9519,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6646/;stream",
     "logoUrl": "https://www.audioramachihuahua.mx/images/favicon.ico",
     "genre": "News",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "LOS40 Tampico",
@@ -9593,7 +9634,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6570/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "La Sabrosita 106.7 (Ciudad Melchor Múzquiz)",
@@ -9706,7 +9748,8 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6638/stream",
     "logoUrl": "https://www.audiorama.mx/wp-content/uploads/2023/03/cropped-favicon-180x180.png",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "104.3 Super Zona (Temax)",
@@ -9934,7 +9977,8 @@
     "streamUrl": "https://cdn1.onstream.audio/proxy/xhita/stream",
     "logoUrl": "https://www.audiorama.mx/contenidos/banners/super--20231003165439.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Romatica",
@@ -9970,7 +10014,8 @@
     "streamUrl": "https://cdn1.onstream.audio/proxy/xhppo/stream",
     "logoUrl": "https://www.audiorama.mx/contenidos/banners/la-bestia-grupera--20231003134447.png",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "106.3 Coahuila Hoy Radio (Piedras Negras)",
@@ -10046,7 +10091,7 @@
     "streamUrl": "https://stream9.mexiserver.com:8342/steam",
     "logoUrl": "https://www.allradio.net/500/qr_SHRehF219xO33tux1R.webp",
     "genre": "Sports",
-    "bitrate": 64
+    "bitrate": 288
   },
   {
     "name": "Exa FM Monterrey",
@@ -10067,7 +10112,8 @@
     "streamUrl": "https://cdn1.onstream.audio/proxy/xhmf/stream",
     "logoUrl": "https://backend-audiorama-media.s3.amazonaws.com/2025/05/IMG-20250415-WA0042.webp",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Euforia 92.9 (Cuauhtémoc)",
@@ -10213,7 +10259,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 192
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
@@ -10541,7 +10587,8 @@
     "streamUrl": "https://stream-289.surfernetwork.com/3c5ctyyv538uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzYzVjdHl5djUzOHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImduSVBxa3BHUnIyTC0zVmdGTTVGeFEiLCJpYXQiOjE3OTM1NTc1NTUsImV4cCI6MTc5MzU1NzYxNX0._JRzGga5NsUnz5r5okavNOvYWvw-6VEpAGd8CXyvfx8",
     "logoUrl": "https://i.postimg.cc/8cdcZybt/xhsb.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Stereo Max 98.1 (San Martín Texmelucan)",
