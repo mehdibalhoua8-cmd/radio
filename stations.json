@@ -1610,8 +1610,7 @@
     "streamUrl": "https://stream-288.surfernetwork.com/p45k5uz5dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwNDVrNXV6NWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVGREVhY3JJVFJ1UmpyQ2dyZEVuSEEiLCJpYXQiOjE3OTM0OTkxNjgsImV4cCI6MTc5MzQ5OTIyOH0.vk09ZH11zPi6f7BW93rLal0qg4V7TZ7m2HwN8MXhX2A",
     "logoUrl": "https://static-media.streema.com/media/cache/de/53/de5362728a4c73f5b6fbaf2c807971e5.png",
     "genre": "Regional",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "D99 98.9 (MTY)",
@@ -1813,7 +1812,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8294/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s90136/images/logod.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "Stereo Beam",
@@ -2085,8 +2084,7 @@
     "streamUrl": "https://radioforte.com/8010/sonidoestrella",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s91350g.png",
     "genre": "News",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "BUENISIIMA 1530 y 1590 (CDMX)",
@@ -2397,7 +2395,7 @@
     "streamUrl": "https://sp2.servidorrprivado.com/8244/stream;",
     "logoUrl": "https://cdn-profiles.tunein.com/s218380/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Radio Melchizedek",
@@ -2715,7 +2713,7 @@
     "streamUrl": "https://stream.zeno.fm/cltpbd1wwacvv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/houseradiomx.png?version=dfb5526cfbff90c0ec1bdbf315822ca204b54073",
     "genre": "General",
-    "bitrate": 320
+    "bitrate": 128
   },
   {
     "name": "Eternamente Enamora2",
@@ -2856,8 +2854,7 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8138/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s90179/images/logod.png",
     "genre": "Music",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "UP! 92.5.2 (Puebla)",
@@ -2962,7 +2959,8 @@
     "streamUrl": "https://stream.zeno.fm/97zhh7dyus8uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/clasicosrockmx.png?version=692664ff09f6147c6a5b0a5282611da87204e32f",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Fogonera",
@@ -3221,7 +3219,8 @@
     "streamUrl": "http://208.115.202.71:8461/stream",
     "logoUrl": "https://cdn.instant.audio/images/logos/emisoras-com-mx/fan-world-anime.png",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Bella Música 106.7 (Tapachula)",
@@ -3304,8 +3303,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7056/stream",
     "logoUrl": "https://cdn-profiles.tunein.com/s91296/images/logod.png",
     "genre": "Music",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "Radio Mexicana (Villahermosa)",
@@ -3675,7 +3673,7 @@
     "streamUrl": "https://stream.zeno.fm/d3s3lyxx58nuv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/abcradiomix.png?version=6ffd3f474cc0c84666b04f45d3e21edfbbdd2bea",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 320
   },
   {
     "name": "La Bonachona Radio",
@@ -4256,7 +4254,7 @@
     "streamUrl": "https://stream20.usastreams.com/8054/stream",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/287/la-99-fm.13dfbf8e.jpg",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 128
   },
   {
     "name": "Apostolicus 1370 (Gdl)",
@@ -4284,8 +4282,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhto",
     "logoUrl": "https://cdn-profiles.tunein.com/s342438/images/logod.png",
     "genre": "Music",
-    "bitrate": 24,
-    "offline": true
+    "bitrate": 24
   },
   {
     "name": "La Gigante 95.3 (Piedras Negras)",
@@ -4650,7 +4647,8 @@
     "streamUrl": "https://sonic.sistemahost.es/8032/stream",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/radioemisor.png?version=659dd4ba6184e2388fd1173f3ba586b428827bb5",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Stereo Love 2012",
@@ -5475,7 +5473,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -6700,8 +6698,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 24,
-    "offline": true
+    "bitrate": 25
   },
   {
     "name": "La Chabela",
@@ -6935,7 +6932,8 @@
     "streamUrl": "http://icecast.ragtec.com.mx:8000/inolvidable",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "LOS40 León",
@@ -8061,8 +8059,7 @@
     "streamUrl": "https://radios.medialive.stream:7002/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Caribe 101.9 FM Cancún",
@@ -8111,8 +8108,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xewf",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-la-bestia-grupera-103-5-fm-nogales-mexico.webp",
     "genre": "Regional",
-    "bitrate": 23,
-    "offline": true
+    "bitrate": 25
   },
   {
     "name": "Buenisiima CDMX",
@@ -8464,7 +8460,8 @@
     "streamUrl": "https://streams.radiomast.io/4672e61f-eea5-424e-a686-da0e7d1088f2",
     "logoUrl": "https://cdn-profiles.tunein.com/s350929/images/logod.png",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Laredos Classic Hits (Nuevo Laredo) 107.3",
@@ -8783,7 +8780,8 @@
     "streamUrl": "https://s2.mexside.net/8054/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Vinotinto Radio Clásicos",
@@ -9002,8 +9000,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7057/;",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "Terminalcoyoacan",
@@ -9186,7 +9183,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8060/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Génesis 98.1 FM",
@@ -9256,7 +9254,8 @@
     "streamUrl": "https://sp3.servidorrprivado.com:10840/stream",
     "logoUrl": "https://i.postimg.cc/HnhPXfQG/lazapoteca.jpg",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Super Stereo Miled 98.9 FM Toluca",
@@ -9785,7 +9784,7 @@
     "streamUrl": "https://stream20.usastreams.com:8070/stream",
     "logoUrl": "https://www.lacomadre1017.com/wp-content/uploads/2025/11/logo_comadre-1.png",
     "genre": "Regional",
-    "bitrate": 112
+    "bitrate": 128
   },
   {
     "name": "Exosfera Radio",
@@ -10201,8 +10200,7 @@
     "streamUrl": "https://streamingcwsradio30.com:7051/;",
     "logoUrl": "https://www.sizart.org.mx/templates/shaper_soccer/images/favicon.ico",
     "genre": "General",
-    "bitrate": 192,
-    "offline": true
+    "bitrate": 192
   },
   {
     "name": "Cafe Radio Pacayal",
@@ -10259,7 +10257,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 96
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
@@ -10538,7 +10536,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhkj",
     "logoUrl": "https://i.postimg.cc/YCrw3Pqs/vida897.png",
     "genre": "Music",
-    "bitrate": 26
+    "bitrate": 25
   },
   {
     "name": "Exa FM 102.9 (Tehuacán)",
@@ -10587,8 +10585,7 @@
     "streamUrl": "https://stream-289.surfernetwork.com/3c5ctyyv538uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzYzVjdHl5djUzOHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImduSVBxa3BHUnIyTC0zVmdGTTVGeFEiLCJpYXQiOjE3OTM1NTc1NTUsImV4cCI6MTc5MzU1NzYxNX0._JRzGga5NsUnz5r5okavNOvYWvw-6VEpAGd8CXyvfx8",
     "logoUrl": "https://i.postimg.cc/8cdcZybt/xhsb.jpg",
     "genre": "Music",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Stereo Max 98.1 (San Martín Texmelucan)",
