@@ -2555,7 +2555,8 @@
     "streamUrl": "https://secure.radiorama.mx:2122/",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90652d.png",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Exa FM 91.7 (Tijuana)",
@@ -3232,7 +3233,8 @@
     "streamUrl": "https://secure.radiorama.mx:2184/",
     "logoUrl": "https://cdn-profiles.tunein.com/s142100/images/logod.png",
     "genre": "News",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Radio Doki",
@@ -3791,7 +3793,8 @@
     "streamUrl": "https://rr5100.globalhost1.com/8002/stream",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Buenisiima 103.9 (Acapulco)",
@@ -4245,8 +4248,7 @@
     "streamUrl": "https://stream.zeno.fm/zc6eqtg84c9uv",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-alegria-mexicana-90-1-fm-la-paz-mexico.webp",
     "genre": "Regional",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "La 99 FM Cuernavaca",
@@ -4281,7 +4283,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhto",
     "logoUrl": "https://cdn-profiles.tunein.com/s342438/images/logod.png",
     "genre": "Music",
-    "bitrate": 24
+    "bitrate": 23
   },
   {
     "name": "La Gigante 95.3 (Piedras Negras)",
@@ -4941,7 +4943,8 @@
     "streamUrl": "https://secure.radiorama.mx:2042/",
     "logoUrl": "https://i.postimg.cc/9FPp1Lx1/magica.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Arroba FM 101.1 (Hermosillo)",
@@ -5473,7 +5476,7 @@
     "streamUrl": "https://stream.zeno.fm/yg63h9ekvjhvv",
     "logoUrl": "https://cdn-profiles.tunein.com/s91306/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 192
   },
   {
     "name": "La Kaliente (Aguascalientes)",
@@ -6243,7 +6246,8 @@
     "streamUrl": "https://radios.lunamedios.mx:8308/;",
     "logoUrl": "https://cdn-profiles.tunein.com/s299113/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Mejor Tuxtepec",
@@ -6698,7 +6702,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 25
+    "bitrate": 23
   },
   {
     "name": "La Chabela",
@@ -6948,7 +6952,8 @@
     "streamUrl": "https://radios.lunamedios.mx/8002/stream",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-latidos-fm-stream-colima-mexico.webp",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "91.5 FM (Morelia)",
@@ -6990,7 +6995,8 @@
     "streamUrl": "https://secure.radiorama.mx:2073/",
     "logoUrl": "https://cdn-profiles.tunein.com/s356741/images/logod.jpg",
     "genre": "News",
-    "bitrate": 32
+    "bitrate": 32,
+    "offline": true
   },
   {
     "name": "Switch 105.9 Ciudad Juárez",
@@ -7704,7 +7710,7 @@
     "streamUrl": "https://stream.zeno.fm/bds3sefnuuquv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 56
   },
   {
     "name": "JM Radio Mas Tropical",
@@ -7781,7 +7787,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8026/stream",
     "logoUrl": "https://radiouat.mx/wp-content/uploads/2022/09/Logo-Radio-1-1024x794.png",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 96,
+    "offline": true
   },
   {
     "name": "Titán (Villahermosa)",
@@ -7889,7 +7896,7 @@
     "streamUrl": "https://stream.zeno.fm/475h26fvz2quv",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 88
   },
   {
     "name": "Éxtasis Digital 102.7 FM",
@@ -7917,7 +7924,7 @@
     "streamUrl": "https://stream.zeno.fm/0ssyb808fxquv.aac",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 64
   },
   {
     "name": "Romance 99.5 FM",
@@ -8023,7 +8030,7 @@
     "streamUrl": "https://audiostreaming.luz.network/stream/2/;",
     "logoUrl": "https://blob.luznoticias.mx/img/rediseno/vintage1013.png",
     "genre": "Music",
-    "bitrate": 224
+    "bitrate": 96
   },
   {
     "name": "99.5 Vida Azul (Tuxpan)",
@@ -8644,7 +8651,8 @@
     "streamUrl": "https://stream.zeno.fm/mgypyrbf5ottv",
     "logoUrl": "https://i.postimg.cc/wM4P2kXq/boomfm1047.webp",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Máxima 100.9 FM Morelia",
@@ -8779,8 +8787,7 @@
     "streamUrl": "https://s2.mexside.net/8054/stream",
     "logoUrl": "",
     "genre": "General",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 16
   },
   {
     "name": "Vinotinto Radio Clásicos",
@@ -8822,7 +8829,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhgda",
     "logoUrl": "https://backend-audiorama-media.s3.amazonaws.com/2024/10/GUADALAJARA-891.png",
     "genre": "Regional",
-    "bitrate": 26
+    "bitrate": 23
   },
   {
     "name": "Radio Vital (Guadalajara)",
@@ -8971,7 +8978,8 @@
     "streamUrl": "https://secure.radiorama.mx:2125/",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90559d.png",
     "genre": "Music",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "+Que Viva México Radio (MTY)",
@@ -9629,8 +9637,7 @@
     "streamUrl": "https://ss1.audiorama.com.mx:6570/stream",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96,
-    "offline": true
+    "bitrate": 96
   },
   {
     "name": "La Sabrosita 106.7 (Ciudad Melchor Múzquiz)",
@@ -10067,8 +10074,7 @@
     "streamUrl": "https://stream20.usastreams.com/8156/stream",
     "logoUrl": "https://radiosinaloa.mx/wp-content/uploads/2020/01/cropped-Logo-Radio-Sinaloa-Barra-superior.png",
     "genre": "News",
-    "bitrate": 48,
-    "offline": true
+    "bitrate": 48
   },
   {
     "name": "Vox 89.3 FM Tampico",
