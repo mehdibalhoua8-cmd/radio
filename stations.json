@@ -122,7 +122,7 @@
     "streamUrl": "https://panel.retrolandigital.com/listen/oldies_internet_radio/listen",
     "logoUrl": "https://static.mytuner.mobi/media/tvos_radios/dwdxek9by6tq.jpg",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Poderosa (Aguascalientes)",
@@ -219,7 +219,7 @@
     "streamUrl": "https://panel.retrolandigital.com:8160/listen",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s190365d.png",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "El Patrón (Xalapa)",
@@ -502,14 +502,14 @@
     "streamUrl": "https://panel.retrolandigital.com/listen/cumbias_inmortales_radio/listen",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "Café Romántico Radio (Monterrey)",
     "streamUrl": "https://panel.retrolandigital.com/radio/8110/listen",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "La Ke Buena San Andrés Tuxtla",
@@ -1019,7 +1019,7 @@
     "streamUrl": "https://stream.zeno.fm/e88fhqnsrk9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/huntersmusik.png?version=3d8b27de07c488a04a4fd8f8482f6013dd7801e7",
     "genre": "General",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Lupe 99.9 (Gdl)",
@@ -1139,7 +1139,7 @@
     "streamUrl": "https://panel.retrolandigital.com/listen/70s_disco_nights/listen",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s155630g.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "Bbc Radio 1 Dance Uk",
@@ -1402,8 +1402,7 @@
     "streamUrl": "https://stream.zeno.fm/zpd5he3sz7zuv",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "La Mexicana 104.9 (Ciudad Guzmán)",
@@ -1916,8 +1915,7 @@
     "streamUrl": "https://stream.zeno.fm/1qhuwrman5zuv",
     "logoUrl": "https://cdn-profiles.tunein.com/s8302/images/logog.jpg",
     "genre": "Music",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "La Raza (Los Reyes)",
@@ -2938,7 +2936,7 @@
     "streamUrl": "https://stream.zeno.fm/fvszk566uc9uv",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/orientecapital.png?version=5aab47f999d809652d3d7d32a849aa9f994141c1",
     "genre": "General",
-    "bitrate": 192
+    "bitrate": 128
   },
   {
     "name": "La Qué Romántica",
@@ -3218,8 +3216,7 @@
     "streamUrl": "http://208.115.202.71:8461/stream",
     "logoUrl": "https://cdn.instant.audio/images/logos/emisoras-com-mx/fan-world-anime.png",
     "genre": "General",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "Bella Música 106.7 (Tapachula)",
@@ -4191,14 +4188,14 @@
     "streamUrl": "https://panel.retrolandigital.com/radio/8180/listen",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/80sonlineradio.png?version=2579abb342ab2f3d8e680330e2a838d193dc042e",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "Fara Fara Radio",
     "streamUrl": "https://panel.retrolandigital.com/radio/8190/listen",
     "logoUrl": "https://station-images-prod.radio-assets.com/300/farafararadio.png?version=978fe5eb6e83e07e7606de535425226edecee08e",
     "genre": "General",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "Danzoneras Inmortales",
@@ -4283,7 +4280,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhto",
     "logoUrl": "https://cdn-profiles.tunein.com/s342438/images/logod.png",
     "genre": "Music",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "La Gigante 95.3 (Piedras Negras)",
@@ -4599,8 +4596,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/solfm1013",
     "logoUrl": "https://cdn-profiles.tunein.com/s8105/images/logod.png",
     "genre": "Regional",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Kvoz 93.1 (San José del Cabo)",
@@ -4782,7 +4778,8 @@
     "streamUrl": "https://radios.yanapak.org/Chililines%20Radio",
     "logoUrl": "",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "89.9 Brisas de Montebello (La Trinitaria)",
@@ -5400,7 +5397,8 @@
     "streamUrl": "https://radios.yanapak.org/gruporadioasta",
     "logoUrl": "https://i.postimg.cc/QM5n4fXR/radioasta.png",
     "genre": "Music",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Hits 106.1 FM Monterrey",
@@ -6282,7 +6280,7 @@
     "streamUrl": "https://panel.retrolandigital.com/listen/cafe_romantico_radio/listen",
     "logoUrl": "https://caferomanticoradio.com/assets/images/crrbann-2000x746-19.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "Nopal A",
@@ -6702,7 +6700,7 @@
     "streamUrl": "https://sg.centrocibernetico.com/audiorama-xhevp",
     "logoUrl": "https://cdn-radiotime-logos.tunein.com/s90519d.png",
     "genre": "Regional",
-    "bitrate": 23
+    "bitrate": 24
   },
   {
     "name": "La Chabela",
@@ -6974,7 +6972,8 @@
     "streamUrl": "https://streaming.servicioswebmx.com/8264/stream",
     "logoUrl": "https://i.postimg.cc/fb2h9fMc/wradio925.jpg",
     "genre": "Sports",
-    "bitrate": 192
+    "bitrate": 192,
+    "offline": true
   },
   {
     "name": "La patrona",
@@ -7399,8 +7398,7 @@
     "streamUrl": "http://stream.zeno.fm/120c3dx8z4zuv",
     "logoUrl": "https://pasion.fm/images/logo.png",
     "genre": "General",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "LOS40 Taxco",
@@ -8986,7 +8984,7 @@
     "streamUrl": "https://panel.retrolandigital.com/listen/que_viva_mexico/listen",
     "logoUrl": "https://thumbnail.anii.io/mx/radio-que-viva-mexico-stream-mexico.webp",
     "genre": "Regional",
-    "bitrate": 96
+    "bitrate": 64
   },
   {
     "name": "neo 101.3 HD3 Los Mochis",
@@ -9259,7 +9257,8 @@
     "streamUrl": "https://sp3.servidorrprivado.com:10840/stream",
     "logoUrl": "https://i.postimg.cc/HnhPXfQG/lazapoteca.jpg",
     "genre": "News",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "Super Stereo Miled 98.9 FM Toluca",
@@ -9736,8 +9735,7 @@
     "streamUrl": "https://radios.blumhost.es/8104/;",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64,
-    "offline": true
+    "bitrate": 64
   },
   {
     "name": "99.7 Globo (Ciudad Acuña)",
@@ -10262,7 +10260,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 96
+    "bitrate": 192
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
