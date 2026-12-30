@@ -48,6 +48,13 @@
     "genre": "Music",
     "bitrate": 48
   },
+   {
+    "name": "Zero Miedo Radio",
+    "streamUrl": "https://radio.zeromiedoradio.com/listen/radio_zero_miedo/radio.mp3",
+    "logoUrl": "https://zeromiedoradio.com/images/logos/logo_v4.png",
+    "genre": "Music",
+    "bitrate": 48
+  },
   {
     "name": "Radio Red 1110 (CDMX)",
     "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac",
