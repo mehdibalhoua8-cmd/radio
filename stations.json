@@ -2598,7 +2598,8 @@
     "streamUrl": "https://cast.zuperdns.net/8016/stream/",
     "logoUrl": "https://cdn-web.tunein.com/assets/img/apple-touch-icon-180.png",
     "genre": "Regional",
-    "bitrate": 32
+    "bitrate": 32,
+    "offline": true
   },
   {
     "name": "Miled Music Carlos Gardel",
@@ -4339,8 +4340,7 @@
     "streamUrl": "https://stream.zeno.fm/kz6tfzrasyxtv",
     "logoUrl": "https://i.postimg.cc/43TH5tgN/wradio1009.jpg",
     "genre": "Sports",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Calvillo FM 101.3",
@@ -5487,7 +5487,8 @@
     "streamUrl": "https://cast.zuperdns.net/8024/stream/",
     "logoUrl": "",
     "genre": "Regional",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "La Q Guanajuato 1590 San Francisco Del",
@@ -6363,7 +6364,8 @@
     "streamUrl": "https://playradio.mx/proxy/los40jose?mp=/stream",
     "logoUrl": "https://globalmediarocks.s3-us-west-1.amazonaws.com/uploads/4e4467ce-9612-4935-82cc-77198589967d/PERFIL.jpg",
     "genre": "Sports",
-    "bitrate": 128
+    "bitrate": 128,
+    "offline": true
   },
   {
     "name": "La Ley 106.3",
@@ -8652,8 +8654,7 @@
     "streamUrl": "https://stream.zeno.fm/mgypyrbf5ottv",
     "logoUrl": "https://i.postimg.cc/wM4P2kXq/boomfm1047.webp",
     "genre": "Music",
-    "bitrate": 128,
-    "offline": true
+    "bitrate": 128
   },
   {
     "name": "Máxima 100.9 FM Morelia",
@@ -9281,7 +9282,8 @@
     "streamUrl": "https://cast.zuperdns.net:8016/stream/1/",
     "logoUrl": "https://grupozer.mx/images/portada/logos/806.png",
     "genre": "Regional",
-    "bitrate": 32
+    "bitrate": 32,
+    "offline": true
   },
   {
     "name": "Globo (Ciudad del Carmen)",
@@ -10011,7 +10013,7 @@
     "streamUrl": "https://stream.zeno.fm/pxsn7t7zfkhvv",
     "logoUrl": "https://static.wixstatic.com/media/c7da22_673fbcf9ced64c7fbf528ed12839c9e6%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/c7da22_673fbcf9ced64c7fbf528ed12839c9e6%7emv2.png",
     "genre": "Regional",
-    "bitrate": 128
+    "bitrate": 96
   },
   {
     "name": "La Bestia Grupera Puerto Peñasco 93.5 FM",
@@ -10262,7 +10264,7 @@
     "streamUrl": "https://stream.zeno.fm/3agiabarewutv",
     "logoUrl": "https://www.radiorama.mx/Develop/players/xhiq/xhiq.jpg",
     "genre": "Music",
-    "bitrate": 192
+    "bitrate": 96
   },
   {
     "name": "La 103 Los Mochis 103.9 FM",
@@ -10715,7 +10717,8 @@
     "streamUrl": "https://shoutcast.uplinkmx.com:8000/;stream/1",
     "logoUrl": "https://i.postimg.cc/6pCtsH2P/xecsac.jpg",
     "genre": "News",
-    "bitrate": 64
+    "bitrate": 64,
+    "offline": true
   },
   {
     "name": "Cuellar Podcaster Radio",
